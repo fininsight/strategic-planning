@@ -1,0 +1,789 @@
+{
+  "bidNtceNo": "R26BK01847763",
+  "bidNtceOrd": "000",
+  "analyzedAt": "2026-11-23T15:30:22.706015",
+  "status": "completed",
+  "source": {
+    "fileName": "붙임1 입찰공고.pdf",
+    "pdfPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01847763-000/붙임1 입찰공고.pdf",
+    "pageCount": 3,
+    "textLength": 3054,
+    "extractionMethod": "converted-pdf-text"
+  },
+  "attachments": [
+    {
+      "fileName": "붙임1 입찰공고.pdf",
+      "extension": ".pdf",
+      "size": 73401,
+      "kindCode": ""
+    },
+    {
+      "fileName": "붙임2 입찰목록 및 세부 품목명세서(LED).hwp",
+      "extension": ".hwp",
+      "size": 270336,
+      "kindCode": ""
+    },
+    {
+      "fileName": "붙임3 계약 관련 제출서류(대학 소정양식).hwp",
+      "extension": ".hwp",
+      "size": 50688,
+      "kindCode": ""
+    },
+    {
+      "fileName": "붙임4 영남이공대학교 산학협력단 사업자등록증.pdf",
+      "extension": ".pdf",
+      "size": 486069,
+      "kindCode": ""
+    }
+  ],
+  "documents": [
+    {
+      "id": "0",
+      "attachmentKey": "33617022e22c1416c455e1f7",
+      "fileName": "붙임1 입찰공고.pdf",
+      "extension": ".pdf",
+      "docType": "입찰공고문",
+      "viewerType": "pdf",
+      "fileUrl": "/api/notices/R26BK01847763/000/files/0",
+      "originalFileUrl": "/api/notices/R26BK01847763/000/original-files/0",
+      "pdfUrl": "/api/notices/R26BK01847763/000/files/0",
+      "filePath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01847763-000/붙임1 입찰공고.pdf",
+      "viewerPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01847763-000/붙임1 입찰공고.pdf",
+      "pdfPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01847763-000/붙임1 입찰공고.pdf",
+      "pageCount": 3,
+      "textLength": 3054,
+      "extractionMethod": "converted-pdf-text",
+      "extractionError": "",
+      "viewerError": "",
+      "documentText": "입 찰 공 고\n【 입찰공고 번호: 구매 국고 공고 제2026-39호】\n1. 입찰에 부치는 사항\n 가. 입찰건명: AID사업 AI Academy 환경개선 공사 자재 구입\n 나. 입찰항목: LED 모듈 외 5종\n ※ [붙임] 규격서 참조\n ※ 상기 입찰 항목을 1개 업체가 일괄입찰, 일괄납품이 가능하여야 함\n 다. 추정금액: 금111,000,000원(금일억일천일백만원), 부가세 포함\n2. 입찰방법: 2단계 공개경쟁입찰-규격가격분리경쟁【규격(사양)입찰-가격입찰】\n3. 입찰관계 일정\n구 분 일 시 장소 또는 방법 등 비 고\n입찰공고 2026.11.23.(월) ~ 2026.12.1.(화) 우리 대학교 홈페이지 게시 G2B(나라장터)\n입찰참가신청서 접수\n- 규격서 포함\n2026.12.1.(화)\n12:00까지\n본관 8층 사무국 총무팀\n(시한 엄수)\n규격(사양) 입찰\n- 규격(사양) 서면심사\n2026.12.2.(수)\n~ 2026.12.3.(목)\n해당부서\n- 규격입찰 통과업체 개별연락\n가격입찰(개찰) 2026.12.4.(금) 13:00 G2B(나라장터) 전자입찰\n계약체결 2026.12.7.(월) 이후 <낙찰업체 개별 연락> 본관 8층 사무국 총무팀 계약 관련 추가 서류 제출\n본 계약사업 진행 및 납품 계약체결 후 해당 부서와 협의\n※ 본 일정은 우리 대학교 사정에 의하여 다소 변경될 수 있음.\n4. 주요공지사항\n 가. 본 입찰의 가격입찰은 전자입찰로만 가능하며, 규격(사양) 입찰을 통과한 업체에 한하여 가격입찰서 \n개찰 예정\n 나. 가격개찰 일시 및 장소\n 1) 일시: 규격(사양)서 평가 후 개찰\n 2) 장소: 국가종합전자조달시스템(나라장터)\n5. 입찰 참가자격\n 가. 「국가를 당사자로 하는 계약에 관한 법률」제27조 규정에 의거 부정당업자가 아닌 자로 \n같은 법 시행령 제12조 및 같은 법 시행규칙 제14조의 규정에 의한 입찰 참가자격 요건\n을 갖춘 자로 조달청 입찰참가자격이 등록된 업체\n 나. 안내전광판(5512190301)을 제조 물품으로 입찰참가자격 등록한 업체\n 다. 정보통신공사업(0036) 업종을 등록한 업체\n 라. 「중소기업제품 구매촉진 및 판로지원에 관한 법률」에 의해 직접생산확인증명서[안내\n전광판(세부품명번호 10자리: 5512190301)]를 소지한 업체이어야 합니다.(전자입찰서 \n제출마감일 전일까지 발급된 것으로서 전자입찰서 제출마감일까지 유효하여야 함)\n 마. 입찰공고 조건에 부합하고, 소정의 기일 내 입찰등록을 필한 업체\n 바. 가격입찰: 본교 규격(사양)입찰(서면심사)에 합격한 업체\n 사. 기타 제한 법령 및 영남이공대학교 내규에 저촉이 없는 업체\n 아. 공동도급 입찰 참여 및 하도급 불허\n6. 입찰 관련 구비서류\n 가. 입찰참가등록 관련 제출서류\n 1) 입찰참가신청서 1부.\n 2) 입찰보증금(입찰금액의 5/100 이상에 해당하는 입찰보증보험증권) 1부.\n 3) 사업자등록증 1부.\n 4) (법인)등기부등본 1부.(해당업체에 한함)\n 5) 인감증명서 1부.\n 6) 사용인감계 1부.\n 7) 국세 및 지방세 완납증명서 각 1부.\n 8) 청렴계약이행서약서 1부.\n 9) 개인정보 수집·이용 동의서 1부.\n 10) 입찰대리인 위임장 1부.(해당업체에 한함)\n 11) 입찰공고된 물품의 납품예정물품 품목사양서 각 1부(대학 소정양식)-전 품목\n - 입찰 참여 업체가 납품하려고 하는 모든 제품의 품목별 세부 사양을 제출\n - 상세 제조사 물품 카탈로그가 있을 시 제출가능(단, 제조사를 제외한 입찰참여 업체 \n정보 기재 불가, 제조사가 직접 입찰참여 하는 경우는 예외로 인정함)\n - 본교 입찰 공고에 공개된 입찰 세부 사양을 단순히 복사하여 제출하지 않도록 유의할 것\n 나. 계약시 구비서류\n 1) 물품공급계약서(대학 소정양식)\n 2) 계약보증금(계약금액의 10/100 이상에 해당하는 계약이행보증보험증권)\n 가) 보증기간은 계약 개시일부터 계약기간 종료일 후 60일까지.\n 나) 계약대상자가 계약상의 의무를 이행하지 아니할 때는 계약보증금은 대학에 귀속함.\n 3) 최종 세부 견적서 1부.\n 4) 제조사 정품공급확약서 및 기술지원확약서 각 1부.\n 다. 제품 납품 후 제출 서류 \n 1) 하자이행보증보험증권(계약금액의 10/100 이상에 해당되는 금액으로 증권을 발행하고, \n그 기간은 납품 후 1년으로 함)\n 2) 전자세금계산서(청구), 통장사본 각 1부.\n7. 입찰보증금의 귀속: 낙찰자가 소정의 기일 내에 계약을 체결하지 아니할 때는 입찰 보증금을 \n대학에 귀속함.\n8. 입찰의 무효: 국가를 당사자로 하는 계약에 관한 법률 시행규칙 제44조 준용\n9. 낙찰자의 선정: 규격(사양)입찰을 통과한 업체에 한하여 가격입찰서를 개찰하며 예정가격 \n이하 최저가격 입찰자를 최종 낙찰자로 선정함.\n 가. 1단계: 규격(사양)입찰: 규격(사양) 서면심사\n 나. 2단계: 가격입찰 / 규격입찰 통과업체에 한함\n10. 지체상금률: 계약기간 내에 납품을 완료하지 못할 경우 계약기간 종료 익일부터 총액에 \n대한 1일 0.75/1000의 지체상금률을 부과함.\n11. 본 물품계약 일반조건에 명기되지 않은 사항으로서 우리 대학교 총장이 필요하다고 인정되는 \n경우에는 국가계약법 관련규정을 준용함.\n12. 입찰관련서류 배부처: 본교 홈페이지, 조달청 입찰공고란 및 우리 대학교 사무국 총무팀(본관 8층) \n13. 기타사항 \n 가. 응찰가격은 모두 부가가치세를 포함한 가격으로 산정하여야 함.\n 나. 입찰 참가자는 입찰 참가 전에 입찰에 관한 제반사항 및 세부 품목명세서를 면밀히 검토, \n숙지하여야 하며, 이를 숙지하지 못한 책임은 입찰참가자에게 있음.\n 다. 보증보험증권 발행시 피보험자, 계약 및 납품 후 세금계산서 발행은 영남이공대학교산학협력단\n(514-82-09525)으로 할 것.\n 라. 본 구입 건의 대금은 물품 납품 및 검수·검사 완료 후 대금 100%를 지급함.\n 마. 기타 입찰 관련 문의 사항은 사무국 총무팀(053-650-9163)으로 문의하시기 바라며 기술적 \n질문사항은 해당 요구부서에 문의할 수 있도록 안내할 예정임.(※공사문의: 053-650-9162)\n 바. 본 입찰공고는 입찰유의서를 갈음함.\n위와 같이 공고함.\n2026년 11월 23일\n영남이공대학교 산학협력단장\n영 남 이 공 대 학 교 총 장",
+      "analysis": {
+        "docType": "입찰공고문",
+        "summary": "가.",
+        "checklist": [
+          "등록한 업체\n 다. 정보통신공사업(0036) 업종을 등록한 업체\n 라. 「중소기업제품 구매촉진 및 판로지원에 관한 법률」에 의해 직접생산확인증명서[안내\n전광판(세부품명번호 10자리: 5512190301)]를 소지한 업체이어야 합니다.(전자",
+          "제출 서류, 제출 방식, 마감 시간 확인",
+          "원문 PDF와 나라장터 공고 상세 정보 대조"
+        ],
+        "scoreTable": [
+          {
+            "item": "배점표/평가기준",
+            "detail": "문서 내 평가항목 또는 배점표 확인 필요"
+          }
+        ],
+        "analysisSource": "rule"
+      }
+    },
+    {
+      "id": "1",
+      "attachmentKey": "04dc9ed99a509925947519be",
+      "fileName": "붙임2 입찰목록 및 세부 품목명세서(LED).hwp",
+      "extension": ".hwp",
+      "docType": "첨부서류",
+      "viewerType": "pdf",
+      "fileUrl": "/api/notices/R26BK01847763/000/files/1",
+      "originalFileUrl": "/api/notices/R26BK01847763/000/original-files/1",
+      "pdfUrl": "/api/notices/R26BK01847763/000/files/1",
+      "filePath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01847763-000/붙임2 입찰목록 및 세부 품목명세서(LED).hwp",
+      "viewerPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01847763-000/converted/붙임2 입찰목록 및 세부 품목명세서(LED).pdf",
+      "pdfPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01847763-000/converted/붙임2 입찰목록 및 세부 품목명세서(LED).pdf",
+      "pageCount": 5,
+      "textLength": 1302,
+      "extractionMethod": "converted-pdf-text",
+      "extractionError": "",
+      "viewerError": "",
+      "documentText": "AID AI Academy \n \n- -\n2026. 11.\n \nⅠ \n \n※ \n※ .\n※ , .\n \n ( ) \nAID LED 288\nAID LED 48\nAID LED Controller 1\nAID 1\nAID 1\nAID 1\n \n1 2 AI Academy LED 288\n2 2 AI Academy LED 48\n3 2 AI Academy LED Controller 1\n4 2 AI Academy 1\n5 2 AI Academy 1\n6 2 AI Academy 1\n \n[ ] AID AI Academy \n \n※ 1-4 \n \n LED , LED , LED , \n LED Module, LED Cabinet, LED Controller, Frame & Bracket\n 2 AI Academy 288\n※ \n※ \nLED : COB , 1.25mm pitch, LED Cabinet \n : 7,200mm X 1,350mm\n : 5,760 x 1,080, 4 12 \n : 800 cd/ \n : 2.92 kW\nLED Controller(1 ) : DP 1,HDMI 2, USB 1, Audio In/Out, 4K \n :\n- \n- LED Module 2 4 , .\n- Full HD 3 .\n- ( 5 ) .\n1. : ① : V ② : -\n③ : KW( Hp) ④ : -\n2. :\n3. ( , ) :\n4. :\n[ ] AID AI Academy \n \n※ 5 \n \n \n Distributed LED Video Wall System\n 2 AI Academy 1\n※ \n※ \n1. Video Wall Decoder : 3EA\n- Video Port : HDMI Out 1, DVI Out 1 , Control Port : RS232 or RS485, IR, I/O\n- Network Port : RJ45, Fiber 1,Resolution : 1920x1080p @60\n2. Input : Agent Encoder 5EA\n- Protocol : H.264, RTSP\n- Video Wall Decoder .\n3. \n- / / / / \n- , , \n- \n- RJ45 Fiber optic Network \n- 2,4,9,16 , Free \n \n- / \n- KC \n- S/W \n1. : ① : V ② : -\n③ : KW( Hp) ④ : -\n2. :\n3. ( , ) :\n4. :\n[ ] AID AI Academy \n \n※ 6 \n \n \n Removal of Existing Facilities and New Installation\n 2 AI Academy 1\n※ \n※ \n- \n1. : ① : V ② : -\n③ : KW( Hp) ④ : -\n2. :\n3. ( , ) :\n4. :",
+      "analysis": {
+        "docType": "첨부서류",
+        "summary": "AID AI Academy \n \n- -\n2026. 11.\n \nⅠ \n \n※ \n※ .\n※ , .\n \n ( ) \nAID LED 288\nAID LED 48\nAID LED Controller 1\nAID 1\nAID 1\nAID 1\n \n1 2 AI Academy LED 288\n2 2 AI Academy LED 48\n3 2 AI Academy LED Controller 1\n4 2 AI Academy 1\n5 2 AI Academy 1\n6 2 AI Academy 1\n \n[ ] AID AI Academy \n \n※ 1-4 \n \n LED , LED , LED , \n LED Module, LED Cabinet, LED Controller, Frame & Brack...",
+        "checklist": [
+          "입찰 참가 자격 및 제한 조건 확인",
+          "제출 서류, 제출 방식, 마감 시간 확인",
+          "원문 PDF와 나라장터 공고 상세 정보 대조"
+        ],
+        "scoreTable": [
+          {
+            "item": "배점표/평가기준",
+            "detail": "문서 내 평가항목 또는 배점표 확인 필요"
+          }
+        ],
+        "analysisSource": "rule"
+      }
+    },
+    {
+      "id": "2",
+      "attachmentKey": "6d2824a50cd776319dc00329",
+      "fileName": "붙임3 계약 관련 제출서류(대학 소정양식).hwp",
+      "extension": ".hwp",
+      "docType": "첨부서류",
+      "viewerType": "pdf",
+      "fileUrl": "/api/notices/R26BK01847763/000/files/2",
+      "originalFileUrl": "/api/notices/R26BK01847763/000/original-files/2",
+      "pdfUrl": "/api/notices/R26BK01847763/000/files/2",
+      "filePath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01847763-000/붙임3 계약 관련 제출서류(대학 소정양식).hwp",
+      "viewerPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01847763-000/converted/붙임3 계약 관련 제출서류(대학 소정양식).pdf",
+      "pdfPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01847763-000/converted/붙임3 계약 관련 제출서류(대학 소정양식).pdf",
+      "pageCount": 8,
+      "textLength": 520,
+      "extractionMethod": "converted-pdf-text",
+      "extractionError": "",
+      "viewerError": "",
+      "documentText": "2026 - 39 \n AID AI Academy \nAID LED 5 \n \n : 2026 12 2 ( ) ~ 2026 12 3 ( ) / \n : 2026 12 4 ( ), 13:00 ~ / G2B( )\n 2 / ( ) - \n \n \n \n \n \n( )\n : ( ) (H.P)\n \n( )\n \n .\n2026. . .\n : \n :\n : [ ]\n \n \n ( ) \n \n \n .\n1. :\n2. :\n3. : ( )\n4. :\n2026 \n \n \n \n , \n \n1. , , \n .\n2. , · · \n .\n , \n , \n , · \n .\n2026 \n :\n : ( )\n \n · \n · ( ) \n · . , .\n▶ \n · · \n , \n \n( , )\n \n \n , , \n \n \n \n \n1. \n□ □ \n2. \n□ □ \n※ · , .\n2026 \n : \n : ( )\n \n \n :\n :\n ( ) :\n :\n :\n :\n ( ) \n .\n2026 \n \n :\n :\n : ( )\n :\n :\n \n ( ) \n202 . . .\n : : ( )\n※ ( ) .\n \n \nNO. ( )\n \n /",
+      "analysis": {
+        "docType": "첨부서류",
+        "summary": "2026 - 39 \n AID AI Academy \nAID LED 5 \n \n : 2026 12 2 ( ) ~ 2026 12 3 ( ) / \n : 2026 12 4 ( ), 13:00 ~ / G2B( )\n 2 / ( ) - \n \n \n \n \n \n( )\n : ( ) (H.P)\n \n( )\n \n .\n2026. . .\n : \n :\n : [ ]\n \n \n ( ) \n \n \n .\n1. :\n2. :\n3. : ( )\n4. :\n2026 \n \n \n \n , \n \n1. , , \n .\n2. , · · \n .\n , \n , \n , · \n .\n2026 \n :\n : ( )\n \n · \n · ( ) \n · . , .\n▶ \n · · \n , \n \n( , )\n \n \n , ,...",
+        "checklist": [
+          "입찰 참가 자격 및 제한 조건 확인",
+          "제출 서류, 제출 방식, 마감 시간 확인",
+          "원문 PDF와 나라장터 공고 상세 정보 대조"
+        ],
+        "scoreTable": [
+          {
+            "item": "배점표/평가기준",
+            "detail": "문서 내 평가항목 또는 배점표 확인 필요"
+          }
+        ],
+        "analysisSource": "rule"
+      }
+    },
+    {
+      "id": "3",
+      "attachmentKey": "a8a87c1a6e4ebd6641f54d84",
+      "fileName": "붙임4 영남이공대학교 산학협력단 사업자등록증.pdf",
+      "extension": ".pdf",
+      "docType": "첨부서류",
+      "viewerType": "pdf",
+      "fileUrl": "/api/notices/R26BK01847763/000/files/3",
+      "originalFileUrl": "/api/notices/R26BK01847763/000/original-files/3",
+      "pdfUrl": "/api/notices/R26BK01847763/000/files/3",
+      "filePath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01847763-000/붙임4 영남이공대학교 산학협력단 사업자등록증.pdf",
+      "viewerPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01847763-000/붙임4 영남이공대학교 산학협력단 사업자등록증.pdf",
+      "pdfPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01847763-000/붙임4 영남이공대학교 산학협력단 사업자등록증.pdf",
+      "pageCount": 1,
+      "textLength": 0,
+      "extractionMethod": "converted-pdf-text",
+      "extractionError": "",
+      "viewerError": "",
+      "documentText": "",
+      "analysis": {
+        "docType": "첨부서류",
+        "summary": "첨부서류 파일입니다. 텍스트 추출 가능 여부를 확인한 뒤 세부 내용을 검토해야 합니다.",
+        "checklist": [
+          "입찰 참가 자격 및 제한 조건 확인",
+          "제출 서류, 제출 방식, 마감 시간 확인",
+          "원문 PDF와 나라장터 공고 상세 정보 대조"
+        ],
+        "scoreTable": [
+          {
+            "item": "배점표/평가기준",
+            "detail": "문서 내 평가항목 또는 배점표 확인 필요"
+          }
+        ],
+        "analysisSource": "rule"
+      }
+    }
+  ],
+  "documentText": "입 찰 공 고\n【 입찰공고 번호: 구매 국고 공고 제2026-39호】\n1. 입찰에 부치는 사항\n 가. 입찰건명: AID사업 AI Academy 환경개선 공사 자재 구입\n 나. 입찰항목: LED 모듈 외 5종\n ※ [붙임] 규격서 참조\n ※ 상기 입찰 항목을 1개 업체가 일괄입찰, 일괄납품이 가능하여야 함\n 다. 추정금액: 금111,000,000원(금일억일천일백만원), 부가세 포함\n2. 입찰방법: 2단계 공개경쟁입찰-규격가격분리경쟁【규격(사양)입찰-가격입찰】\n3. 입찰관계 일정\n구 분 일 시 장소 또는 방법 등 비 고\n입찰공고 2026.11.23.(월) ~ 2026.12.1.(화) 우리 대학교 홈페이지 게시 G2B(나라장터)\n입찰참가신청서 접수\n- 규격서 포함\n2026.12.1.(화)\n12:00까지\n본관 8층 사무국 총무팀\n(시한 엄수)\n규격(사양) 입찰\n- 규격(사양) 서면심사\n2026.12.2.(수)\n~ 2026.12.3.(목)\n해당부서\n- 규격입찰 통과업체 개별연락\n가격입찰(개찰) 2026.12.4.(금) 13:00 G2B(나라장터) 전자입찰\n계약체결 2026.12.7.(월) 이후 <낙찰업체 개별 연락> 본관 8층 사무국 총무팀 계약 관련 추가 서류 제출\n본 계약사업 진행 및 납품 계약체결 후 해당 부서와 협의\n※ 본 일정은 우리 대학교 사정에 의하여 다소 변경될 수 있음.\n4. 주요공지사항\n 가. 본 입찰의 가격입찰은 전자입찰로만 가능하며, 규격(사양) 입찰을 통과한 업체에 한하여 가격입찰서 \n개찰 예정\n 나. 가격개찰 일시 및 장소\n 1) 일시: 규격(사양)서 평가 후 개찰\n 2) 장소: 국가종합전자조달시스템(나라장터)\n5. 입찰 참가자격\n 가. 「국가를 당사자로 하는 계약에 관한 법률」제27조 규정에 의거 부정당업자가 아닌 자로 \n같은 법 시행령 제12조 및 같은 법 시행규칙 제14조의 규정에 의한 입찰 참가자격 요건\n을 갖춘 자로 조달청 입찰참가자격이 등록된 업체\n 나. 안내전광판(5512190301)을 제조 물품으로 입찰참가자격 등록한 업체\n 다. 정보통신공사업(0036) 업종을 등록한 업체\n 라. 「중소기업제품 구매촉진 및 판로지원에 관한 법률」에 의해 직접생산확인증명서[안내\n전광판(세부품명번호 10자리: 5512190301)]를 소지한 업체이어야 합니다.(전자입찰서 \n제출마감일 전일까지 발급된 것으로서 전자입찰서 제출마감일까지 유효하여야 함)\n 마. 입찰공고 조건에 부합하고, 소정의 기일 내 입찰등록을 필한 업체\n 바. 가격입찰: 본교 규격(사양)입찰(서면심사)에 합격한 업체\n 사. 기타 제한 법령 및 영남이공대학교 내규에 저촉이 없는 업체\n 아. 공동도급 입찰 참여 및 하도급 불허\n6. 입찰 관련 구비서류\n 가. 입찰참가등록 관련 제출서류\n 1) 입찰참가신청서 1부.\n 2) 입찰보증금(입찰금액의 5/100 이상에 해당하는 입찰보증보험증권) 1부.\n 3) 사업자등록증 1부.\n 4) (법인)등기부등본 1부.(해당업체에 한함)\n 5) 인감증명서 1부.\n 6) 사용인감계 1부.\n 7) 국세 및 지방세 완납증명서 각 1부.\n 8) 청렴계약이행서약서 1부.\n 9) 개인정보 수집·이용 동의서 1부.\n 10) 입찰대리인 위임장 1부.(해당업체에 한함)\n 11) 입찰공고된 물품의 납품예정물품 품목사양서 각 1부(대학 소정양식)-전 품목\n - 입찰 참여 업체가 납품하려고 하는 모든 제품의 품목별 세부 사양을 제출\n - 상세 제조사 물품 카탈로그가 있을 시 제출가능(단, 제조사를 제외한 입찰참여 업체 \n정보 기재 불가, 제조사가 직접 입찰참여 하는 경우는 예외로 인정함)\n - 본교 입찰 공고에 공개된 입찰 세부 사양을 단순히 복사하여 제출하지 않도록 유의할 것\n 나. 계약시 구비서류\n 1) 물품공급계약서(대학 소정양식)\n 2) 계약보증금(계약금액의 10/100 이상에 해당하는 계약이행보증보험증권)\n 가) 보증기간은 계약 개시일부터 계약기간 종료일 후 60일까지.\n 나) 계약대상자가 계약상의 의무를 이행하지 아니할 때는 계약보증금은 대학에 귀속함.\n 3) 최종 세부 견적서 1부.\n 4) 제조사 정품공급확약서 및 기술지원확약서 각 1부.\n 다. 제품 납품 후 제출 서류 \n 1) 하자이행보증보험증권(계약금액의 10/100 이상에 해당되는 금액으로 증권을 발행하고, \n그 기간은 납품 후 1년으로 함)\n 2) 전자세금계산서(청구), 통장사본 각 1부.\n7. 입찰보증금의 귀속: 낙찰자가 소정의 기일 내에 계약을 체결하지 아니할 때는 입찰 보증금을 \n대학에 귀속함.\n8. 입찰의 무효: 국가를 당사자로 하는 계약에 관한 법률 시행규칙 제44조 준용\n9. 낙찰자의 선정: 규격(사양)입찰을 통과한 업체에 한하여 가격입찰서를 개찰하며 예정가격 \n이하 최저가격 입찰자를 최종 낙찰자로 선정함.\n 가. 1단계: 규격(사양)입찰: 규격(사양) 서면심사\n 나. 2단계: 가격입찰 / 규격입찰 통과업체에 한함\n10. 지체상금률: 계약기간 내에 납품을 완료하지 못할 경우 계약기간 종료 익일부터 총액에 \n대한 1일 0.75/1000의 지체상금률을 부과함.\n11. 본 물품계약 일반조건에 명기되지 않은 사항으로서 우리 대학교 총장이 필요하다고 인정되는 \n경우에는 국가계약법 관련규정을 준용함.\n12. 입찰관련서류 배부처: 본교 홈페이지, 조달청 입찰공고란 및 우리 대학교 사무국 총무팀(본관 8층) \n13. 기타사항 \n 가. 응찰가격은 모두 부가가치세를 포함한 가격으로 산정하여야 함.\n 나. 입찰 참가자는 입찰 참가 전에 입찰에 관한 제반사항 및 세부 품목명세서를 면밀히 검토, \n숙지하여야 하며, 이를 숙지하지 못한 책임은 입찰참가자에게 있음.\n 다. 보증보험증권 발행시 피보험자, 계약 및 납품 후 세금계산서 발행은 영남이공대학교산학협력단\n(514-82-09525)으로 할 것.\n 라. 본 구입 건의 대금은 물품 납품 및 검수·검사 완료 후 대금 100%를 지급함.\n 마. 기타 입찰 관련 문의 사항은 사무국 총무팀(053-650-9163)으로 문의하시기 바라며 기술적 \n질문사항은 해당 요구부서에 문의할 수 있도록 안내할 예정임.(※공사문의: 053-650-9162)\n 바. 본 입찰공고는 입찰유의서를 갈음함.\n위와 같이 공고함.\n2026년 11월 23일\n영남이공대학교 산학협력단장\n영 남 이 공 대 학 교 총 장",
+  "summary": {
+    "title": "AID사업 AI Academy 환경개선 공사 자재 구입",
+    "budget": "공고서 확인",
+    "deadline": "공고서 확인",
+    "method": "2단계 공개경쟁입찰-규격가격분리경쟁【규격(사양)입찰-가격입찰】",
+    "requirements": [
+      {
+        "label": "입찰 자격",
+        "text": "공고서의 입찰참가자격 항목 확인 필요"
+      },
+      {
+        "label": "과업 범위",
+        "text": "가. 입찰건명: AID사업 AI Academy 환경개선 공사 자재 구입\n 나. 입찰항목: LED 모듈 외 5종\n ※ [붙임] 규격서 참조\n ※ 상기 입찰 항목을 1개 업체가 일괄입찰, 일괄납품이 가능하여야 함\n 다. 추정금액: 금111,000,000원(금일억일천일백만원), 부가세 포함"
+      }
+    ],
+    "strength": "PDF 변환본에서 공고문 텍스트를 직접 추출했습니다. 자격, 일정, 예산 항목을 우선 검토할 수 있습니다.",
+    "risk": "원본 HWP와 PDF 변환본 내용이 다를 경우 원본이 우선될 수 있으므로 최종 제출 전 원본 공고서를 함께 확인해야 합니다.",
+    "opportunity": "공고서와 제안요청서의 평가항목을 기준으로 당사 강점과 수행 경험을 연결해 제안 전략을 정리할 필요가 있습니다.",
+    "timeline": [
+      {
+        "label": "입찰 서류 제출 마감",
+        "date": "공고서 확인"
+      },
+      {
+        "label": "공고 상세 일정",
+        "date": "공고서 원문 기준 확인"
+      }
+    ],
+    "analysisVersion": 30,
+    "insightSource": "rule"
+  },
+  "proposalSheets": {
+    "id": "R26BK01847763-000",
+    "sourceFile": "붙임1 입찰공고.pdf",
+    "generatedAt": "2026-11-23T15:30:20.446810",
+    "match": {
+      "noticeId": "R26BK01847763-000",
+      "bidNtceNo": "R26BK01847763",
+      "bidNtceOrd": "000",
+      "noticeNumber": "R26BK01847763-000",
+      "projectName": "AID사업 AI Academy 환경개선 공사 자재 구입",
+      "keywords": [
+        "AID사업 AI Academy 환경개선 공사 자재 구입",
+        "R26BK01847763-000"
+      ]
+    },
+    "noticeInfo": {
+      "details": [
+        {
+          "label": "공고종류",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "수요기관",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "사업(과제)명",
+          "value": "AID사업 AI Academy 환경개선 공사 자재 구입",
+          "note": ""
+        },
+        {
+          "label": "담당자 연락처",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "입찰공고번호",
+          "value": "R26BK01847763-000",
+          "note": ""
+        },
+        {
+          "label": "공고명",
+          "value": "AID사업 AI Academy 환경개선 공사 자재 구입",
+          "note": ""
+        },
+        {
+          "label": "입찰 참가 자격",
+          "value": "이 등록된 업체\n 나. 안내전광판(5512190301)을 제조 물품으로 입찰참가자격 등록한 업체\n 다. 정보통신공사업(0036) 업종을 등록한 업체\n 라. 「중소기업제품 구매촉진 및 판로지원에 관한 법률」에 의해 직접생산확인증명서[안내\n전광판(세부품명번호 10자리: 5512190301)]를 소지한 업체이어야 합니다.(전자입찰서 \n제출마감일 전일까지 발급된 것으로서 전자입찰서 제출마감일까지 유효하여야 함)\n 마. 입찰공고 조건에 부합하고, 소정의 기일 내 입찰등록을 필한 업체\n 바. 가격입찰: 본교 규격(사양)입찰(서면심사)에 합격한 업체\n 사. 기타 제한 법령 및 영남이공대학교 내규에 저촉이 없는 업체\n 아. 공동도급 입찰 참여 및 하도급 불허",
+          "note": ""
+        },
+        {
+          "label": "공동수급협정서 제출 및 구성방식",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "입찰방식",
+          "value": "2단계 공개경쟁입찰-규격가격분리경쟁【규격(사양)입찰-가격입찰】",
+          "note": ""
+        },
+        {
+          "label": "서류일자(=제출일자=입찰일자)",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "세부품명",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "낙찰방법세부기준",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "계약방법",
+          "value": "2단계 공개경쟁입찰-규격가격분리경쟁【규격(사양)입찰-가격입찰】",
+          "note": ""
+        },
+        {
+          "label": "낙찰방법",
+          "value": "2단계 공개경쟁입찰-규격가격분리경쟁【규격(사양)입찰-가격입찰】",
+          "note": ""
+        },
+        {
+          "label": "계약구분",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "사업금액",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "납품기한(사업수행기간)",
+          "value": "종료일 후 60일까지.",
+          "note": ""
+        },
+        {
+          "label": "제안 발표",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "비고",
+          "value": "첨부파일 원문 텍스트 기반 자동 추출",
+          "note": ""
+        }
+      ],
+      "detailGroups": [
+        {
+          "category": "사업 개요",
+          "items": [
+            {
+              "label": "사업명",
+              "value": "AID사업 AI Academy 환경개선 공사 자재 구입",
+              "note": ""
+            },
+            {
+              "label": "발주처",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "예산",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "사업 기간",
+              "value": "종료일 후 60일까지.",
+              "note": ""
+            },
+            {
+              "label": "과업 범위",
+              "value": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "category": "평가 방식",
+          "items": [
+            {
+              "label": "계약/낙찰 방식",
+              "value": "2단계 공개경쟁입찰-규격가격분리경쟁【규격(사양)입찰-가격입찰】",
+              "note": ""
+            },
+            {
+              "label": "협상/적격심사 여부",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "기술:가격 배점비",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "평가 절차",
+              "value": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "category": "제출 형식 제한",
+          "items": [
+            {
+              "label": "제안서 매수 제한",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "규격",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "원본/사본/PDF/HWPX 등 형식",
+              "value": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "category": "일정·방법",
+          "items": [
+            {
+              "label": "마감 일시",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "제출 방법·제출처",
+              "value": "나라장터) 입찰참가신청서 접수 - 규격서 포함 2026.12.1.(화) 12:00까지 본관 8층 사무국 총무팀 (시한 엄수) 규격(사양) 입찰 - 규격(사양) 서면심사 2026.12.2.(수) ~ 2026.12.3.(목) 해당부서 - 규격입찰 통과업체 개별연락 가격입찰(개찰) 2026.12.4.(금) 13:00 G2B(나라장터) 전자입찰 계약체결 2026.12.7.(월) 이후 <낙찰업체 개별 연락>",
+              "note": ""
+            },
+            {
+              "label": "질의응답·설명회 일정",
+              "value": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "category": "공동수급 의무",
+          "items": [
+            {
+              "label": "컨소시엄 구성 의무·제한",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "주관사 지분 요건",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "의무 하도급 비율",
+              "value": "",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "code": "",
+          "requirement": "이 등록된 업체",
+          "name": "이 등록된 업체",
+          "detail": "이 등록된 업체",
+          "type": "확인",
+          "category": "입찰 참가 자격",
+          "source": ""
+        },
+        {
+          "code": "",
+          "requirement": "안내전광판(5512190301)을 제조 물품으로 입찰참가자격 등록한 업체",
+          "name": "안내전광판(5512190301)을 제조 물품으로 입찰참가자격 등록한 업체",
+          "detail": "안내전광판(5512190301)을 제조 물품으로 입찰참가자격 등록한 업체",
+          "type": "확인",
+          "category": "입찰 참가 자격",
+          "source": ""
+        },
+        {
+          "code": "",
+          "requirement": "정보통신공사업(0036) 업종을 등록한 업체",
+          "name": "정보통신공사업(0036) 업종을 등록한 업체",
+          "detail": "정보통신공사업(0036) 업종을 등록한 업체",
+          "type": "확인",
+          "category": "입찰 참가 자격",
+          "source": ""
+        },
+        {
+          "code": "",
+          "requirement": "「중소기업제품 구매촉진 및 판로지원에 관한 법률」에 의해 직접생산확인증명",
+          "name": "「중소기업제품 구매촉진 및 판로지원에 관한 법률」에 의해 직접생산확인증명",
+          "detail": "「중소기업제품 구매촉진 및 판로지원에 관한 법률」에 의해 직접생산확인증명서[안내\n전광판(세부품명번호 10자리: 5512190301)]를 소지한 업체이어야 합니다.(전자입찰서 \n제출마감일 전일까지 발급된 것으로서 전자입찰서 제출마감일까지 유효하여야 함)",
+          "type": "필수",
+          "category": "입찰 참가 자격",
+          "source": ""
+        },
+        {
+          "code": "",
+          "requirement": "입찰공고 조건에 부합하고, 소정의 기일 내 입찰등록을 필한 업체",
+          "name": "입찰공고 조건에 부합하고, 소정의 기일 내 입찰등록을 필한 업체",
+          "detail": "입찰공고 조건에 부합하고, 소정의 기일 내 입찰등록을 필한 업체",
+          "type": "필수",
+          "category": "입찰 참가 자격",
+          "source": ""
+        },
+        {
+          "code": "",
+          "requirement": "가격입찰: 본교 규격(사양)입찰(서면심사)에 합격한 업체",
+          "name": "가격입찰: 본교 규격(사양)입찰(서면심사)에 합격한 업체",
+          "detail": "가격입찰: 본교 규격(사양)입찰(서면심사)에 합격한 업체",
+          "type": "확인",
+          "category": "입찰 참가 자격",
+          "source": ""
+        },
+        {
+          "code": "",
+          "requirement": "기타 제한 법령 및 영남이공대학교 내규에 저촉이 없는 업체",
+          "name": "기타 제한 법령 및 영남이공대학교 내규에 저촉이 없는 업체",
+          "detail": "기타 제한 법령 및 영남이공대학교 내규에 저촉이 없는 업체",
+          "type": "확인",
+          "category": "입찰 참가 자격",
+          "source": ""
+        },
+        {
+          "code": "",
+          "requirement": "공동도급 입찰 참여 및 하도급 불허",
+          "name": "공동도급 입찰 참여 및 하도급 불허",
+          "detail": "공동도급 입찰 참여 및 하도급 불허",
+          "type": "확인",
+          "category": "입찰 참가 자격",
+          "source": ""
+        }
+      ],
+      "risks": [
+        {
+          "title": "실적·인증 요건",
+          "detail": "중소기업제품 구매촉진 및 판로지원에 관한 법률」에 의해 직접생산확인증명서[안내",
+          "severity": "확인"
+        },
+        {
+          "title": "공동수급·하도급",
+          "detail": "하도급 불허",
+          "severity": "확인"
+        },
+        {
+          "title": "감점·실격 조건",
+          "detail": "무효: 국가를 당사자로 하는 계약에 관한 법률 시행규칙 제44조 준용",
+          "severity": "확인"
+        }
+      ],
+      "clarifications": [
+        {
+          "question": "기술평가와 가격평가의 정확한 배점비를 확인해야 합니다.",
+          "reason": "공고문상 자동 추출 결과 배점비가 명확하지 않습니다."
+        },
+        {
+          "question": "제안서 매수 제한과 별도 제출본별 제한을 확인해야 합니다.",
+          "reason": "제안서 분량 제한이 공고문상 불명확합니다."
+        }
+      ],
+      "summary": {
+        "projectName": "AID사업 AI Academy 환경개선 공사 자재 구입",
+        "agency": "",
+        "noticeNumber": "R26BK01847763-000",
+        "budget": "",
+        "period": "종료일 후 60일까지.",
+        "deadline": "",
+        "method": "2단계 공개경쟁입찰-규격가격분리경쟁【규격(사양)입찰-가격입찰】",
+        "contractMethod": "2단계 공개경쟁입찰-규격가격분리경쟁【규격(사양)입찰-가격입찰】"
+      }
+    },
+    "checklist": {
+      "title": "제출 서류 목록",
+      "subtitle": "사업(과제)명: AID사업 AI Academy 환경개선 공사 자재 구입",
+      "method": "제출방법: 2단계 공개경쟁입찰-규격가격분리경쟁【규격(사양)입찰-가격입찰】",
+      "headers": [
+        "No",
+        "제출서류",
+        "서식",
+        "담당자",
+        "주관기관(대표사)",
+        "마감일",
+        "비고"
+      ],
+      "organizationHeaders": [
+        "주관기관(대표사)"
+      ],
+      "items": [
+        {
+          "no": 1,
+          "document": "입찰참가신청서",
+          "form": "별지 1",
+          "owner": "",
+          "organizations": [
+            {
+              "name": "주관기관(대표사)",
+              "required": true,
+              "checked": false
+            }
+          ],
+          "deadline": "",
+          "note": "",
+          "extra": ""
+        }
+      ],
+      "notes": [
+        "첨부파일 원문 텍스트 기반 자동 추출 결과입니다. 최종 제출 전 원문 검증이 필요합니다."
+      ]
+    },
+    "scoring": {
+      "title": "배점표 분석",
+      "totalSummary": "평가항목 1개 추출",
+      "items": [
+        {
+          "major": "평가항목",
+          "middle": "",
+          "minor": "본 구입 건의 대금은 물품 납품 및 검수·검사 완료 후 대금",
+          "score": 100.0,
+          "weight": 100.0,
+          "grade": "A",
+          "strategy": "Win Theme 핵심 적용. 독자적 방법론과 정량 목표를 전면 배치",
+          "detail": "본 구입 건의 대금은 물품 납품 및 검수·검사 완료 후 대금 100점"
+        }
+      ],
+      "totals": {
+        "score": 100.0,
+        "weight": 100.0,
+        "gradeA": 1,
+        "gradeB": 0,
+        "gradeC": 0
+      }
+    },
+    "analysisVersion": 30
+  },
+  "proposalMapping": {
+    "id": "R26BK01847763-000",
+    "generatedAt": "2026-11-23T15:30:22.705995",
+    "sourceAnalysisAt": "2026-11-23T15:30:20.446810",
+    "projectName": "AID사업 AI Academy 환경개선 공사 자재 구입",
+    "sourceFile": "붙임1 입찰공고.pdf",
+    "requirementSourceFiles": [
+      "붙임1 입찰공고.pdf",
+      "붙임2 입찰목록 및 세부 품목명세서(LED).hwp",
+      "붙임3 계약 관련 제출서류(대학 소정양식).hwp",
+      "붙임4 영남이공대학교 산학협력단 사업자등록증.pdf"
+    ],
+    "extractionWarnings": [
+      "RFP 원문에서 요구사항 코드를 찾지 못해 기존 분석 요약을 보조 자료로 사용했습니다."
+    ],
+    "documentTypes": [
+      {
+        "type": "quantitative",
+        "label": "정량제안서",
+        "detected": false
+      },
+      {
+        "type": "qualitative",
+        "label": "정성제안서",
+        "detected": false
+      }
+    ],
+    "requirementTraceability": [
+      {
+        "code": "코드 미확인-001",
+        "name": "이 등록된 업체",
+        "detail": "이 등록된 업체",
+        "source": "proposalSheets.noticeInfo.requirements",
+        "proposalType": "quantitative",
+        "targetSection": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "코드 미확인-002",
+        "name": "안내전광판(5512190301)을 제조 물품으로 입찰참가자격 등록한 업체",
+        "detail": "안내전광판(5512190301)을 제조 물품으로 입찰참가자격 등록한 업체",
+        "source": "proposalSheets.noticeInfo.requirements",
+        "proposalType": "quantitative",
+        "targetSection": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "코드 미확인-003",
+        "name": "정보통신공사업(0036) 업종을 등록한 업체",
+        "detail": "정보통신공사업(0036) 업종을 등록한 업체",
+        "source": "proposalSheets.noticeInfo.requirements",
+        "proposalType": "quantitative",
+        "targetSection": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "코드 미확인-004",
+        "name": "「중소기업제품 구매촉진 및 판로지원에 관한 법률」에 의해 직접생산확인증명",
+        "detail": "「중소기업제품 구매촉진 및 판로지원에 관한 법률」에 의해 직접생산확인증명서[안내 전광판(세부품명번호 10자리: 5512190301)]를 소지한 업체이어야 합니다.(전자입찰서 제출마감일 전일까지 발급된 것으로서 전자입찰서 제출마감일까지 유효하여야 함)",
+        "source": "proposalSheets.noticeInfo.requirements",
+        "proposalType": "quantitative",
+        "targetSection": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "코드 미확인-005",
+        "name": "입찰공고 조건에 부합하고, 소정의 기일 내 입찰등록을 필한 업체",
+        "detail": "입찰공고 조건에 부합하고, 소정의 기일 내 입찰등록을 필한 업체",
+        "source": "proposalSheets.noticeInfo.requirements",
+        "proposalType": "quantitative",
+        "targetSection": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "코드 미확인-006",
+        "name": "가격입찰: 본교 규격(사양)입찰(서면심사)에 합격한 업체",
+        "detail": "가격입찰: 본교 규격(사양)입찰(서면심사)에 합격한 업체",
+        "source": "proposalSheets.noticeInfo.requirements",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅰ. 사업 이해 및 추진 방향",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "코드 미확인-007",
+        "name": "기타 제한 법령 및 영남이공대학교 내규에 저촉이 없는 업체",
+        "detail": "기타 제한 법령 및 영남이공대학교 내규에 저촉이 없는 업체",
+        "source": "proposalSheets.noticeInfo.requirements",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅰ. 사업 이해 및 추진 방향",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "코드 미확인-008",
+        "name": "공동도급 입찰 참여 및 하도급 불허",
+        "detail": "공동도급 입찰 참여 및 하도급 불허",
+        "source": "proposalSheets.noticeInfo.requirements",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅰ. 사업 이해 및 추진 방향",
+        "status": "mapped",
+        "note": ""
+      }
+    ],
+    "scoringPagePlan": [
+      {
+        "scoreItem": "본 구입 건의 대금은 물품 납품 및 검수·검사 완료 후 대금",
+        "score": 100.0,
+        "targetSection": "정성제안서 Ⅲ. 요구사항별 이행 방안",
+        "proposalType": "qualitative",
+        "recommendedPages": 50,
+        "mappedRequirementCodes": [],
+        "source": "배점표",
+        "detail": "본 구입 건의 대금은 물품 납품 및 검수·검사 완료 후 대금 100점"
+      }
+    ],
+    "scoringSource": "proposalSheets.scoring",
+    "tableOfContents": [
+      {
+        "proposalType": "quantitative",
+        "title": "정량제안서",
+        "children": [
+          {
+            "title": "Ⅱ. 입찰 참가자격 및 증빙",
+            "section": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+            "requirementCodes": [
+              "코드 미확인-001",
+              "코드 미확인-002",
+              "코드 미확인-003",
+              "코드 미확인-004",
+              "코드 미확인-005"
+            ],
+            "recommendedPages": 0
+          }
+        ]
+      },
+      {
+        "proposalType": "qualitative",
+        "title": "정성제안서",
+        "children": [
+          {
+            "title": "Ⅰ. 사업 이해 및 추진 방향",
+            "section": "정성제안서 Ⅰ. 사업 이해 및 추진 방향",
+            "requirementCodes": [
+              "코드 미확인-006",
+              "코드 미확인-007",
+              "코드 미확인-008"
+            ],
+            "recommendedPages": 0
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "totalRequirements": 8,
+      "mappedRequirements": 8,
+      "unmappedRequirements": [],
+      "ambiguousRequirements": [],
+      "isComplete": false,
+      "message": "RFP 원문에서 요구사항 코드를 찾지 못해 기존 분석 요약을 보조 자료로 사용했습니다."
+    }
+  }
+}
