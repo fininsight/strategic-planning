@@ -1,80 +1,78 @@
 {
-  "generatedAt": "2026-11-30T15:44:20.842279",
+  "generatedAt": "2026-12-07T15:44:20.230052",
   "summary": {
     "qualified": 32,
     "disqualified": 0,
     "keywords": [
-      "빅데이터",
       "데이터분석",
-      "교육",
       "AI",
-      "양성",
+      "빅데이터",
+      "교육",
       "리터러시",
-      "인공지능"
+      "인공지능",
+      "양성"
     ]
   },
   "notices": [
     {
-      "keyword": "교육",
+      "keyword": "데이터분석",
       "task": "용역",
-      "number": "R26BK01834671-000",
-      "bidNtceNo": "R26BK01834671",
+      "number": "R26BK01882821-000",
+      "bidNtceNo": "R26BK01882821",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "부산교육대학교  AI 디지털 중심 에듀테크 전자도서관(교육특화 콘텐츠 플랫폼) 구축 용역",
-      "agency": "조달청 부산지방조달청",
-      "demandAgency": "부산교육대학교",
-      "region": "부산",
-      "closeAt": "2026-12-15T10:00:00",
-      "postedAt": "2026-11-30T12:39:00",
-      "method": "전자입찰",
-      "industry": "SW(디지털콘텐츠)",
-      "matchedCodes": [
-        "1469"
-      ],
-      "qualificationSource": "검색조건(API)",
-      "budget": 136363636,
-      "score": 95,
-      "grade": "S",
-      "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: 조달청 부산지방조달청",
-        "예산 적정 (3천만~5억)"
-      ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01834671&bidPbancOrd=000",
-      "keywords": [
-        "교육",
-        "AI"
-      ]
-    },
-    {
-      "keyword": "AI",
-      "task": "용역",
-      "number": "R26BK01863011-000",
-      "bidNtceNo": "R26BK01863011",
-      "bidNtceOrd": "000",
-      "category": "일반",
-      "title": "2027년 AI 기반 아동·청소년 온라인 성착취 탐지·신고 시스템 운영 및 유지관리",
-      "agency": "한국여성인권진흥원",
-      "demandAgency": "한국여성인권진흥원",
-      "region": "전국",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T09:46:00",
+      "title": "데이터안심구역 AI 기반 데이터 분석·활용 플랫폼 구축",
+      "agency": "강원대학교 산학협력단",
+      "demandAgency": "강원대학교 산학협력단",
+      "region": "강원",
+      "closeAt": "2026-12-18T11:00:00",
+      "postedAt": "2026-12-07T10:04:00",
       "method": "전자입찰",
       "industry": "SW(컴퓨터관련서비스)",
       "matchedCodes": [
         "1468"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 136363636,
-      "score": 90,
+      "budget": 90727273,
+      "score": 91,
       "grade": "S",
       "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: 한국여성인권진흥원",
+        "빅데이터+AI 동시 매칭",
         "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863011&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882821&bidPbancOrd=000",
+      "keywords": [
+        "데이터분석",
+        "AI"
+      ]
+    },
+    {
+      "keyword": "AI",
+      "task": "용역",
+      "number": "R26BK01883595-000",
+      "bidNtceNo": "R26BK01883595",
+      "bidNtceOrd": "000",
+      "category": "일반",
+      "title": "2026학년도 글로벌 AI 리서치 프로그램 위탁 운영 용역 입찰 공고",
+      "agency": "대구광역시교육청 대구일과학고등학교",
+      "demandAgency": "대구광역시교육청 대구일과학고등학교",
+      "region": "대구",
+      "closeAt": "2026-12-18T10:00:00",
+      "postedAt": "2026-12-07T13:27:00",
+      "method": "전자입찰",
+      "industry": "기타자유업종",
+      "matchedCodes": [
+        "9999"
+      ],
+      "qualificationSource": "검색조건(API)",
+      "budget": 67954545,
+      "score": 81,
+      "grade": "A",
+      "reasons": [
+        "AI 응용 사업 직접 매칭",
+        "예산 적정 (3천만~5억)"
+      ],
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883595&bidPbancOrd=000",
       "keywords": [
         "AI"
       ]
@@ -82,16 +80,16 @@
     {
       "keyword": "AI",
       "task": "용역",
-      "number": "R26BK01864384-000",
-      "bidNtceNo": "R26BK01864384",
+      "number": "R26BK01882649-000",
+      "bidNtceNo": "R26BK01882649",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "클라우드 기반 AI 플랫폼 운용 서버",
-      "agency": "(재)한국조선해양기자재연구원",
-      "demandAgency": "(재)한국조선해양기자재연구원",
-      "region": "전국",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T10:20:00",
+      "title": "AI 어플라이언스 구매",
+      "agency": "재단법인 한국특허기술진흥원 서울지점",
+      "demandAgency": "재단법인 한국특허기술진흥원 서울지점",
+      "region": "서울",
+      "closeAt": "2026-12-15T14:00:00",
+      "postedAt": "2026-12-07T10:19:00",
       "method": "전자입찰",
       "industry": "SW(컴퓨터관련서비스) / 기타자유업종",
       "matchedCodes": [
@@ -99,174 +97,76 @@
         "9999"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 136363636,
-      "score": 90,
-      "grade": "S",
+      "budget": 50000000,
+      "score": 80,
+      "grade": "A",
       "reasons": [
         "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: (재)한국조선해양기자재연구원",
+        "고가치 발주기관: 재단법인 한국특허기술진흥원 서울지점",
         "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864384&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882649&bidPbancOrd=000",
       "keywords": [
         "AI"
       ]
     },
     {
-      "keyword": "인공지능",
+      "keyword": "AI",
       "task": "용역",
-      "number": "R26BK01843717-001",
-      "bidNtceNo": "R26BK01843717",
-      "bidNtceOrd": "001",
-      "category": "일반",
-      "title": "자율형 인공지능 적합 데이터 파이프라인 및 데이터 품질 관리 시스템 구축사업",
-      "agency": "조달청",
-      "demandAgency": "국가과학기술연구회",
-      "region": "전국",
-      "closeAt": "2026-12-16T10:00:00",
-      "postedAt": "2026-11-30T10:35:00",
-      "method": "전자입찰",
-      "industry": "SW(컴퓨터관련서비스)",
-      "matchedCodes": [
-        "1468"
-      ],
-      "qualificationSource": "검색조건(API)",
-      "budget": 395754545,
-      "score": 90,
-      "grade": "S",
-      "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: 조달청",
-        "예산 적정 (3천만~5억)"
-      ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01843717&bidPbancOrd=001",
-      "keywords": [
-        "인공지능"
-      ]
-    },
-    {
-      "keyword": "인공지능",
-      "task": "용역",
-      "number": "R26BK01864639-000",
-      "bidNtceNo": "R26BK01864639",
+      "number": "R26BK01883222-000",
+      "bidNtceNo": "R26BK01883222",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "자율형 인공지능 적합 데이터 파이프라인 및 데이터 품질 관리 시스템 구축사업",
-      "agency": "조달청",
-      "demandAgency": "국가과학기술연구회",
+      "title": "[제2026-국제산학34호] 경희대학교 AI 부트캠프 2026학년도 중급 비교과 교과목 개발 및 운영 용역",
+      "agency": "경희대학교산학협력단",
+      "demandAgency": "경희대학교산학협력단",
       "region": "전국",
       "closeAt": "2026-12-22T10:00:00",
-      "postedAt": "2026-11-30T14:10:00",
+      "postedAt": "2026-12-07T10:30:00",
       "method": "전자입찰",
-      "industry": "SW(컴퓨터관련서비스)",
+      "industry": "기타자유업종",
       "matchedCodes": [
-        "1468"
-      ],
-      "qualificationSource": "검색조건(API)",
-      "budget": 395754545,
-      "score": 90,
-      "grade": "S",
-      "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: 조달청",
-        "예산 적정 (3천만~5억)"
-      ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864639&bidPbancOrd=000",
-      "keywords": [
-        "인공지능"
-      ]
-    },
-    {
-      "keyword": "AI",
-      "task": "용역",
-      "number": "R26BK01864570-000",
-      "bidNtceNo": "R26BK01864570",
-      "bidNtceOrd": "000",
-      "category": "일반",
-      "title": "클라우드 기반 AI기반 지원 플랫폼",
-      "agency": "(재)한국조선해양기자재연구원",
-      "demandAgency": "(재)한국조선해양기자재연구원",
-      "region": "전국",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T10:42:00",
-      "method": "전자입찰",
-      "industry": "SW(컴퓨터관련서비스) / 기타자유업종",
-      "matchedCodes": [
-        "1468",
         "9999"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 772727273,
-      "score": 85,
-      "grade": "S",
+      "budget": 110000000,
+      "score": 80,
+      "grade": "A",
       "reasons": [
         "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: (재)한국조선해양기자재연구원"
+        "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864570&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883222&bidPbancOrd=000",
       "keywords": [
         "AI"
       ]
     },
     {
-      "keyword": "교육",
+      "keyword": "AI",
       "task": "용역",
-      "number": "R26BK01864051-000",
-      "bidNtceNo": "R26BK01864051",
+      "number": "R26BK01882567-000",
+      "bidNtceNo": "R26BK01882567",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "전남대학교 AI 기본 교육·연구용 GPU 클러스터 구축",
-      "agency": "전남대학교 정보화본부",
-      "demandAgency": "전남대학교 정보화본부",
-      "region": "전남",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T08:27:00",
+      "title": "경기오산소프트웨어고 AI·협동로봇 융합 실습실 구축 물품 구매",
+      "agency": "경기도교육청 경기오산소프트웨어고등학교",
+      "demandAgency": "경기도교육청 경기오산소프트웨어고등학교",
+      "region": "경기",
+      "closeAt": "2026-12-28T10:00:00",
+      "postedAt": "2026-12-07T10:56:00",
       "method": "전자입찰",
-      "industry": "SW(컴퓨터관련서비스) / 기타자유업종",
+      "industry": "기타자유업종",
       "matchedCodes": [
-        "1468",
         "9999"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 2109090909,
-      "score": 81,
+      "budget": 571680909,
+      "score": 80,
       "grade": "A",
       "reasons": [
         "AI 응용 사업 직접 매칭"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864051&bidPbancOrd=000",
-      "keywords": [
-        "교육",
-        "AI"
-      ]
-    },
-    {
-      "keyword": "AI",
-      "task": "용역",
-      "number": "R26BK01864522-000",
-      "bidNtceNo": "R26BK01864522",
-      "bidNtceOrd": "000",
-      "category": "일반",
-      "title": "제5기 AI ADVANCED 과정 운영 용역",
-      "agency": "전남대학교 교육혁신본부",
-      "demandAgency": "전남대학교 교육혁신본부",
-      "region": "전남",
-      "closeAt": "2026-12-14T12:00:00",
-      "postedAt": "2026-11-30T11:08:00",
-      "method": "전자입찰",
-      "industry": "기타자유업종",
-      "matchedCodes": [
-        "9999"
-      ],
-      "qualificationSource": "검색조건(API)",
-      "budget": 39090909,
-      "score": 81,
-      "grade": "A",
-      "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "예산 적정 (3천만~5억)"
-      ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864522&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882567&bidPbancOrd=000",
       "keywords": [
         "AI"
       ]
@@ -274,30 +174,31 @@
     {
       "keyword": "AI",
       "task": "용역",
-      "number": "R26BK01865372-000",
-      "bidNtceNo": "R26BK01865372",
+      "number": "R26BK01882872-000",
+      "bidNtceNo": "R26BK01882872",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "(재공고)AI 설계 통합 플랫폼 연계를 위한 초고속 사출성형 시뮬레이터 탑재 및 AICAE 인터페이싱 기술 개발",
+      "title": "AI 자율실험실 설계 용역",
       "agency": "한국생산기술연구원",
       "demandAgency": "한국생산기술연구원",
       "region": "전국",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T13:56:00",
+      "closeAt": "2026-12-18T12:00:00",
+      "postedAt": "2026-12-07T09:37:00",
       "method": "전자입찰",
       "industry": "기타자유업종",
       "matchedCodes": [
         "9999"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 13600000,
-      "score": 80,
+      "budget": 45000000,
+      "score": 75,
       "grade": "A",
       "reasons": [
         "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: 한국생산기술연구원"
+        "고가치 발주기관: 한국생산기술연구원",
+        "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865372&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882872&bidPbancOrd=000",
       "keywords": [
         "AI"
       ]
@@ -305,30 +206,29 @@
     {
       "keyword": "AI",
       "task": "용역",
-      "number": "R26BK01864220-000",
-      "bidNtceNo": "R26BK01864220",
+      "number": "R26BK01883087-000",
+      "bidNtceNo": "R26BK01883087",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "금속 소재 AI 파운데이션 모델 개발용 GPU 서버 구축",
-      "agency": "한국재료연구원",
-      "demandAgency": "한국재료연구원",
+      "title": "대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업",
+      "agency": "영남이공대학교",
+      "demandAgency": "영남이공대학교",
       "region": "전국",
-      "closeAt": "2026-12-08T10:00:00",
-      "postedAt": "2026-11-30T09:53:00",
+      "closeAt": "2027-01-18T12:00:00",
+      "postedAt": "2026-12-07T10:10:00",
       "method": "전자입찰",
       "industry": "기타자유업종",
       "matchedCodes": [
         "9999"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 27000000,
-      "score": 80,
+      "budget": 660000000,
+      "score": 75,
       "grade": "A",
       "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: 한국재료연구원"
+        "AI 응용 사업 직접 매칭"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864220&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883087&bidPbancOrd=000",
       "keywords": [
         "AI"
       ]
@@ -336,31 +236,29 @@
     {
       "keyword": "AI",
       "task": "용역",
-      "number": "R26BK01853286-000",
-      "bidNtceNo": "R26BK01853286",
+      "number": "R26BK01883228-000",
+      "bidNtceNo": "R26BK01883228",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "GNU우주항공방산연구소 연구지원 AI 컴퓨팅자원 구매",
-      "agency": "조달청 경남지방조달청",
-      "demandAgency": "경상국립대학교",
-      "region": "경남",
-      "closeAt": "2026-12-08T10:00:00",
-      "postedAt": "2026-11-30T10:58:00",
+      "title": "한림성심대학교 산학협력단 AI 스마트캠퍼스(VR) 시스템 구축",
+      "agency": "한림성심대학교 산학협력단",
+      "demandAgency": "한림성심대학교 산학협력단",
+      "region": "전국",
+      "closeAt": "2026-12-18T10:00:00",
+      "postedAt": "2026-12-07T10:33:00",
       "method": "전자입찰",
-      "industry": "기타자유업종",
+      "industry": "SW(컴퓨터관련서비스)",
       "matchedCodes": [
-        "9999"
+        "1468"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 445545455,
-      "score": 75,
+      "budget": 19800000,
+      "score": 73,
       "grade": "A",
       "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: 조달청 경남지방조달청",
-        "예산 적정 (3천만~5억)"
+        "AI 응용 사업 직접 매칭"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853286&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883228&bidPbancOrd=000",
       "keywords": [
         "AI"
       ]
@@ -368,48 +266,262 @@
     {
       "keyword": "AI",
       "task": "용역",
-      "number": "R26BK01862712-000",
-      "bidNtceNo": "R26BK01862712",
+      "number": "R26BK01883728-000",
+      "bidNtceNo": "R26BK01883728",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "[성장엔진 브랜드 단과대학 및 AI 거점대학 패키지] 기계공학부 용융로 장착 글로브박스 구매",
-      "agency": "조달청 부산지방조달청",
-      "demandAgency": "부산대학교",
-      "region": "부산",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T13:24:00",
+      "title": "2026년(2차년도) AI 기반의 학생역량관리(SCM)시스템 고도화 구축 계약",
+      "agency": "신안산대학교 산학협력단",
+      "demandAgency": "신안산대학교 산학협력단",
+      "region": "전국",
+      "closeAt": "2026-12-18T14:00:00",
+      "postedAt": "2026-12-07T14:29:00",
       "method": "전자입찰",
       "industry": "기타자유업종",
       "matchedCodes": [
         "9999"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 118700000,
-      "score": 75,
+      "budget": 272727273,
+      "score": 73,
       "grade": "A",
       "reasons": [
         "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: 조달청 부산지방조달청",
         "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862712&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883728&bidPbancOrd=000",
       "keywords": [
         "AI"
       ]
     },
     {
-      "keyword": "교육",
+      "keyword": "AI",
       "task": "용역",
-      "number": "R26BK01864182-000",
-      "bidNtceNo": "R26BK01864182",
+      "number": "R26BK01883091-000",
+      "bidNtceNo": "R26BK01883091",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "특성화실습랩 AI·모빌리티 분야 교육용 로봇 구매",
-      "agency": "강원대학교 원주캠퍼스",
-      "demandAgency": "강원대학교 원주캠퍼스",
-      "region": "강원",
-      "closeAt": "2026-12-11T14:00:00",
-      "postedAt": "2026-11-30T10:54:00",
+      "title": "JST공유대학 AI 기반 학사관리시스템 고도화",
+      "agency": "전북대학교",
+      "demandAgency": "전북대학교",
+      "region": "전북",
+      "closeAt": "2026-12-18T10:00:00",
+      "postedAt": "2026-12-07T10:13:00",
+      "method": "전자입찰",
+      "industry": "SW(컴퓨터관련서비스)",
+      "matchedCodes": [
+        "1468"
+      ],
+      "qualificationSource": "검색조건(API)",
+      "budget": 72727273,
+      "score": 68,
+      "grade": "B",
+      "reasons": [
+        "AI 응용 사업 직접 매칭",
+        "예산 적정 (3천만~5억)"
+      ],
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883091&bidPbancOrd=000",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "keyword": "AI",
+      "task": "용역",
+      "number": "R26BK01883331-000",
+      "bidNtceNo": "R26BK01883331",
+      "bidNtceOrd": "000",
+      "category": "일반",
+      "title": "협업지능 physical AI 제조 실증 협동 로봇 Cell 플랫폼",
+      "agency": "전북대학교 산학협력단",
+      "demandAgency": "전북대학교 산학협력단",
+      "region": "전북",
+      "closeAt": "2026-12-18T12:00:00",
+      "postedAt": "2026-12-07T11:43:00",
+      "method": "전자입찰",
+      "industry": "기타자유업종",
+      "matchedCodes": [
+        "9999"
+      ],
+      "qualificationSource": "검색조건(API)",
+      "budget": 3636363636,
+      "score": 68,
+      "grade": "B",
+      "reasons": [
+        "AI 응용 사업 직접 매칭"
+      ],
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883331&bidPbancOrd=000",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "keyword": "AI",
+      "task": "용역",
+      "number": "R26BK01883806-000",
+      "bidNtceNo": "R26BK01883806",
+      "bidNtceOrd": "000",
+      "category": "일반",
+      "title": "협업지능 Physical AI 제조 실증 데이터구축·검증플랫폼 구매",
+      "agency": "전북대학교 산학협력단",
+      "demandAgency": "전북대학교 산학협력단",
+      "region": "전북",
+      "closeAt": "2026-12-18T14:00:00",
+      "postedAt": "2026-12-07T12:57:00",
+      "method": "전자입찰",
+      "industry": "기타자유업종",
+      "matchedCodes": [
+        "9999"
+      ],
+      "qualificationSource": "검색조건(API)",
+      "budget": 1545454545,
+      "score": 68,
+      "grade": "B",
+      "reasons": [
+        "AI 응용 사업 직접 매칭"
+      ],
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883806&bidPbancOrd=000",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "keyword": "AI",
+      "task": "용역",
+      "number": "R26BK01883587-000",
+      "bidNtceNo": "R26BK01883587",
+      "bidNtceOrd": "000",
+      "category": "일반",
+      "title": "첨단 AI 기반 디지털의료기기 신속제품화 지원사업(AX-Sprint 300) - 디지털의료기기 신속 인허가를 위한 임상시험 수탁(CRO) 용역 (RS-SWALLOW · RS-SLEEP)",
+      "agency": "주식회사 알에스리햅",
+      "demandAgency": "주식회사 알에스리햅",
+      "region": "전국",
+      "closeAt": "2026-12-18T10:00:00",
+      "postedAt": "2026-12-07T11:23:00",
+      "method": "전자입찰",
+      "industry": "기타자유업종",
+      "matchedCodes": [
+        "9999"
+      ],
+      "qualificationSource": "검색조건(API)",
+      "budget": 191857000,
+      "score": 63,
+      "grade": "B",
+      "reasons": [
+        "AI 응용 사업 직접 매칭",
+        "예산 적정 (3천만~5억)"
+      ],
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883587&bidPbancOrd=000",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "keyword": "AI",
+      "task": "용역",
+      "number": "R26BK01882813-000",
+      "bidNtceNo": "R26BK01882813",
+      "bidNtceOrd": "000",
+      "category": "일반",
+      "title": "AI자율실험실을 이용한 디스플레이 고정세 패턴을 위한 TFT 배선 식각 소재 및 공정 개발_식각",
+      "agency": "(주)이엠테크",
+      "demandAgency": "(주)이엠테크",
+      "region": "전국",
+      "closeAt": "2026-12-18T10:00:00",
+      "postedAt": "2026-12-07T09:24:00",
+      "method": "전자입찰",
+      "industry": "기타자유업종",
+      "matchedCodes": [
+        "9999"
+      ],
+      "qualificationSource": "검색조건(API)",
+      "budget": 81818182,
+      "score": 63,
+      "grade": "B",
+      "reasons": [
+        "AI 응용 사업 직접 매칭",
+        "예산 적정 (3천만~5억)"
+      ],
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882813&bidPbancOrd=000",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "keyword": "AI",
+      "task": "용역",
+      "number": "R26BK01882856-000",
+      "bidNtceNo": "R26BK01882856",
+      "bidNtceOrd": "000",
+      "category": "일반",
+      "title": "AI 자율실험실을 이용한 디스플레이 고정세 패턴을 위한 TFT 배선 식각 소재 및 공정 개발_배합",
+      "agency": "(주)이엠테크",
+      "demandAgency": "(주)이엠테크",
+      "region": "전국",
+      "closeAt": "2026-12-18T10:00:00",
+      "postedAt": "2026-12-07T09:30:00",
+      "method": "전자입찰",
+      "industry": "기타자유업종",
+      "matchedCodes": [
+        "9999"
+      ],
+      "qualificationSource": "검색조건(API)",
+      "budget": 63636364,
+      "score": 63,
+      "grade": "B",
+      "reasons": [
+        "AI 응용 사업 직접 매칭",
+        "예산 적정 (3천만~5억)"
+      ],
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882856&bidPbancOrd=000",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "keyword": "AI",
+      "task": "용역",
+      "number": "R26BK01881102-000",
+      "bidNtceNo": "R26BK01881102",
+      "bidNtceOrd": "000",
+      "category": "일반",
+      "title": "[신산업] AI 협동로봇 및 AI 제어시스템 실습장치 구입",
+      "agency": "조선이공대학교 산학협력단",
+      "demandAgency": "조선이공대학교 산학협력단",
+      "region": "전국",
+      "closeAt": "2026-12-18T14:00:00",
+      "postedAt": "2026-12-07T10:05:00",
+      "method": "전자입찰",
+      "industry": "기타자유업종",
+      "matchedCodes": [
+        "9999"
+      ],
+      "qualificationSource": "검색조건(API)",
+      "budget": 54454545,
+      "score": 63,
+      "grade": "B",
+      "reasons": [
+        "AI 응용 사업 직접 매칭",
+        "예산 적정 (3천만~5억)"
+      ],
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881102&bidPbancOrd=000",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "keyword": "AI",
+      "task": "용역",
+      "number": "R26BK01883297-000",
+      "bidNtceNo": "R26BK01883297",
+      "bidNtceOrd": "000",
+      "category": "일반",
+      "title": "AI 연산용 GPU_PA202602840",
+      "agency": "서울대학교산학협력단",
+      "demandAgency": "서울대학교산학협력단",
+      "region": "서울",
+      "closeAt": "2026-12-15T10:00:00",
+      "postedAt": "2026-12-07T10:39:00",
       "method": "전자입찰",
       "industry": "기타자유업종",
       "matchedCodes": [
@@ -417,449 +529,260 @@
       ],
       "qualificationSource": "검색조건(API)",
       "budget": 54545455,
-      "score": 71,
-      "grade": "A",
+      "score": 63,
+      "grade": "B",
       "reasons": [
         "AI 응용 사업 직접 매칭",
         "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864182&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883297&bidPbancOrd=000",
       "keywords": [
-        "교육",
+        "AI"
+      ]
+    },
+    {
+      "keyword": "AI",
+      "task": "용역",
+      "number": "R26BK01883971-000",
+      "bidNtceNo": "R26BK01883971",
+      "bidNtceOrd": "000",
+      "category": "일반",
+      "title": "(동의대학교 산학협력단) 정보보호특성화대학사업단 AI 실습용 기자재(AI Workstation 외 1종) 구입 건",
+      "agency": "동의대학교 산학협력단",
+      "demandAgency": "동의대학교 산학협력단",
+      "region": "전국",
+      "closeAt": "2026-12-15T10:00:00",
+      "postedAt": "2026-12-07T13:38:00",
+      "method": "전자입찰",
+      "industry": "기타자유업종",
+      "matchedCodes": [
+        "9999"
+      ],
+      "qualificationSource": "검색조건(API)",
+      "budget": 120727272,
+      "score": 63,
+      "grade": "B",
+      "reasons": [
+        "AI 응용 사업 직접 매칭",
+        "예산 적정 (3천만~5억)"
+      ],
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883971&bidPbancOrd=000",
+      "keywords": [
         "AI"
       ]
     },
     {
       "keyword": "교육",
       "task": "용역",
-      "number": "R26BK01852418-000",
-      "bidNtceNo": "R26BK01852418",
+      "number": "R26BK01884007-000",
+      "bidNtceNo": "R26BK01884007",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "2026학년도 한국국방과학고등학교 국방 AI·SW교육 기자재 구입(조립식 컴퓨터 2종)",
-      "agency": "강원특별자치도교육청 한국국방과학고등학교",
-      "demandAgency": "강원특별자치도교육청 한국국방과학고등학교",
-      "region": "강원",
-      "closeAt": "2026-12-08T10:00:00",
-      "postedAt": "2026-11-30T15:04:00",
-      "method": "전자입찰",
-      "industry": "기타자유업종",
-      "matchedCodes": [
-        "9999"
-      ],
-      "qualificationSource": "검색조건(API)",
-      "budget": 256978182,
-      "score": 71,
-      "grade": "A",
-      "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "예산 적정 (3천만~5억)"
-      ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01852418&bidPbancOrd=000",
-      "keywords": [
-        "교육",
-        "AI"
-      ]
-    },
-    {
-      "keyword": "AI",
-      "task": "용역",
-      "number": "R26BK01865854-000",
-      "bidNtceNo": "R26BK01865854",
-      "bidNtceOrd": "000",
-      "category": "일반",
-      "title": "(재공고)AI 기반 금형 설계 자동화를 위한 학습 데이터 생성 체계 및 AICADCAECAD 인터페이스 개발",
-      "agency": "한국생산기술연구원",
-      "demandAgency": "한국생산기술연구원",
+      "title": "2027년 직무교육 콘텐츠 개발 및 법정교육 등 위탁운영 용역",
+      "agency": "근로복지공단 인재개발원",
+      "demandAgency": "근로복지공단 인재개발원",
       "region": "전국",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T15:02:00",
+      "closeAt": "2026-12-21T10:00:00",
+      "postedAt": "2026-12-07T14:07:00",
       "method": "전자입찰",
-      "industry": "기타자유업종",
+      "industry": "SW(디지털콘텐츠)",
       "matchedCodes": [
-        "9999"
+        "1469"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 13600000,
-      "score": 70,
-      "grade": "A",
-      "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: 한국생산기술연구원"
-      ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865854&bidPbancOrd=000",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "keyword": "AI",
-      "task": "용역",
-      "number": "R26BK01862697-000",
-      "bidNtceNo": "R26BK01862697",
-      "bidNtceOrd": "000",
-      "category": "일반",
-      "title": "[성장엔진 브랜드 단과대학 및 AI 거점대학 패키지] 첨단융합학부 Physical AI용 전지·반도체 소재의 신뢰성 분석 시스템 구매",
-      "agency": "조달청 부산지방조달청",
-      "demandAgency": "부산대학교",
-      "region": "부산",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T13:23:00",
-      "method": "전자입찰",
-      "industry": "기타자유업종",
-      "matchedCodes": [
-        "9999"
-      ],
-      "qualificationSource": "검색조건(API)",
-      "budget": 727272727,
-      "score": 70,
-      "grade": "A",
-      "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: 조달청 부산지방조달청"
-      ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862697&bidPbancOrd=000",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "keyword": "AI",
-      "task": "용역",
-      "number": "R26BK01862701-000",
-      "bidNtceNo": "R26BK01862701",
-      "bidNtceOrd": "000",
-      "category": "일반",
-      "title": "[성장엔진 브랜드 단과대학  및 AI 거점대학 패키지] 항공우주공학과 우주환경 모사용 열진공 시험설비 구매",
-      "agency": "조달청 부산지방조달청",
-      "demandAgency": "부산대학교",
-      "region": "부산",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T13:23:00",
-      "method": "전자입찰",
-      "industry": "기타자유업종",
-      "matchedCodes": [
-        "9999"
-      ],
-      "qualificationSource": "검색조건(API)",
-      "budget": 543700000,
-      "score": 70,
-      "grade": "A",
-      "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: 조달청 부산지방조달청"
-      ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862701&bidPbancOrd=000",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "keyword": "AI",
-      "task": "용역",
-      "number": "R26BK01862704-000",
-      "bidNtceNo": "R26BK01862704",
-      "bidNtceOrd": "000",
-      "category": "일반",
-      "title": "[성장엔진 브랜드 단과대학 및 AI 거점대학 패키지] 항공우주공학과 로터 음향 호버 시험설비 구매",
-      "agency": "조달청 부산지방조달청",
-      "demandAgency": "부산대학교",
-      "region": "부산",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T13:24:00",
-      "method": "전자입찰",
-      "industry": "기타자유업종",
-      "matchedCodes": [
-        "9999"
-      ],
-      "qualificationSource": "검색조건(API)",
-      "budget": 636363636,
-      "score": 70,
-      "grade": "A",
-      "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: 조달청 부산지방조달청"
-      ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862704&bidPbancOrd=000",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "keyword": "인공지능",
-      "task": "용역",
-      "number": "R26BK01866170-000",
-      "bidNtceNo": "R26BK01866170",
-      "bidNtceOrd": "000",
-      "category": "일반",
-      "title": "가공산업의 인공지능 전환 전망 및 사업화 전략 연구용역",
-      "agency": "한국생산기술연구원",
-      "demandAgency": "한국생산기술연구원",
-      "region": "전국",
-      "closeAt": "2026-12-11T12:00:00",
-      "postedAt": "2026-11-30T15:42:00",
-      "method": "전자입찰",
-      "industry": "기타자유업종",
-      "matchedCodes": [
-        "9999"
-      ],
-      "qualificationSource": "검색조건(API)",
-      "budget": 17272727,
-      "score": 70,
-      "grade": "A",
-      "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "고가치 발주기관: 한국생산기술연구원"
-      ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866170&bidPbancOrd=000",
-      "keywords": [
-        "인공지능"
-      ]
-    },
-    {
-      "keyword": "교육",
-      "task": "용역",
-      "number": "R26BK01864354-000",
-      "bidNtceNo": "R26BK01864354",
-      "bidNtceOrd": "000",
-      "category": "일반",
-      "title": "2027년 종합교육연수원 서비스 유지관리 및 운영 지원",
-      "agency": "조달청 대구지방조달청",
-      "demandAgency": "한국교육학술정보원",
-      "region": "대구",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T11:04:00",
-      "method": "전자입찰",
-      "industry": "SW(컴퓨터관련서비스)",
-      "matchedCodes": [
-        "1468"
-      ],
-      "qualificationSource": "검색조건(API)",
-      "budget": 272727273,
-      "score": 65,
+      "budget": 200000000,
+      "score": 61,
       "grade": "B",
       "reasons": [
         "교육 일반 매칭",
-        "고가치 발주기관: 조달청 대구지방조달청",
         "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864354&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01884007&bidPbancOrd=000",
       "keywords": [
         "교육"
       ]
     },
     {
-      "keyword": "AI",
+      "keyword": "교육",
       "task": "용역",
-      "number": "R26BK01864489-000",
-      "bidNtceNo": "R26BK01864489",
+      "number": "R26BK01883761-000",
+      "bidNtceNo": "R26BK01883761",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "한림성심대학교 산학협력단 간호학과 성인시뮬레이터(AI기능 포함) 구입",
-      "agency": "한림성심대학교 산학협력단",
-      "demandAgency": "한림성심대학교 산학협력단",
-      "region": "전국",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T10:22:00",
+      "title": "2027. 경남교육 소설미디어(SNS) 운영 용역",
+      "agency": "경상남도교육청",
+      "demandAgency": "경상남도교육청",
+      "region": "경남",
+      "closeAt": "2026-12-18T10:00:00",
+      "postedAt": "2026-12-07T15:28:00",
       "method": "전자입찰",
-      "industry": "기타자유업종",
+      "industry": "SW(디지털콘텐츠)",
       "matchedCodes": [
-        "9999"
+        "1469"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 170909091,
-      "score": 63,
+      "budget": 143490000,
+      "score": 61,
       "grade": "B",
       "reasons": [
-        "AI 응용 사업 직접 매칭",
+        "교육 일반 매칭",
         "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864489&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883761&bidPbancOrd=000",
       "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "keyword": "AI",
-      "task": "용역",
-      "number": "R26BK01864469-000",
-      "bidNtceNo": "R26BK01864469",
-      "bidNtceOrd": "000",
-      "category": "일반",
-      "title": "앵커사업단 ULB+센터 전략산업 인센티브 과제 AI Care Lab 환경개선",
-      "agency": "위덕대학교산학협력단",
-      "demandAgency": "위덕대학교산학협력단",
-      "region": "전국",
-      "closeAt": "2026-12-11T14:00:00",
-      "postedAt": "2026-11-30T11:55:00",
-      "method": "전자입찰",
-      "industry": "기타자유업종",
-      "matchedCodes": [
-        "9999"
-      ],
-      "qualificationSource": "검색조건(API)",
-      "budget": 180000000,
-      "score": 63,
-      "grade": "B",
-      "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "예산 적정 (3천만~5억)"
-      ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864469&bidPbancOrd=000",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "keyword": "AI",
-      "task": "용역",
-      "number": "R26BK01865233-000",
-      "bidNtceNo": "R26BK01865233",
-      "bidNtceOrd": "000",
-      "category": "일반",
-      "title": "AI 기반 터널화재 선제대응 시스템 물품구매",
-      "agency": "주식회사 이스온",
-      "demandAgency": "주식회사 이스온",
-      "region": "전국",
-      "closeAt": "2026-12-11T16:00:00",
-      "postedAt": "2026-11-30T13:45:00",
-      "method": "전자입찰",
-      "industry": "기타자유업종",
-      "matchedCodes": [
-        "9999"
-      ],
-      "qualificationSource": "검색조건(API)",
-      "budget": 449400000,
-      "score": 63,
-      "grade": "B",
-      "reasons": [
-        "AI 응용 사업 직접 매칭",
-        "예산 적정 (3천만~5억)"
-      ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865233&bidPbancOrd=000",
-      "keywords": [
-        "AI"
+        "교육"
       ]
     },
     {
       "keyword": "교육",
       "task": "용역",
-      "number": "R26BK01864124-000",
-      "bidNtceNo": "R26BK01864124",
+      "number": "R26BK01869126-000",
+      "bidNtceNo": "R26BK01869126",
+      "bidNtceOrd": "000",
+      "category": "긴급",
+      "title": "2027년도 과장후보자 역량 심화교육 운영 위탁 용역(긴급)",
+      "agency": "법무부 대전지방교정청",
+      "demandAgency": "법무부 대전지방교정청",
+      "region": "대전",
+      "closeAt": "2026-12-18T12:00:00",
+      "postedAt": "2026-12-07T09:28:00",
+      "method": "전자입찰",
+      "industry": "학술연구용역",
+      "matchedCodes": [
+        "1169"
+      ],
+      "qualificationSource": "검색조건(API)",
+      "budget": 32236364,
+      "score": 61,
+      "grade": "B",
+      "reasons": [
+        "교육 일반 매칭",
+        "예산 적정 (3천만~5억)"
+      ],
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869126&bidPbancOrd=000",
+      "keywords": [
+        "교육"
+      ]
+    },
+    {
+      "keyword": "양성",
+      "task": "용역",
+      "number": "R26BK01882531-000",
+      "bidNtceNo": "R26BK01882531",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "2027 상상비즈아카데미 교육시설 운영 및 창작자 지원 용역",
-      "agency": "(재)서울경제진흥원",
-      "demandAgency": "(재)서울경제진흥원",
-      "region": "서울",
-      "closeAt": "2026-12-22T10:00:00",
-      "postedAt": "2026-11-30T09:14:00",
+      "title": "2027 갈등 조정 전문가 양성 연수 위탁 운영 용역(재공고)",
+      "agency": "경기도교육청 경기도화성오산교육지원청",
+      "demandAgency": "경기도교육청 경기도화성오산교육지원청",
+      "region": "경기",
+      "closeAt": "2026-12-18T10:00:00",
+      "postedAt": "2026-12-07T12:54:00",
+      "method": "전자입찰",
+      "industry": "학술연구용역",
+      "matchedCodes": [
+        "1169"
+      ],
+      "qualificationSource": "검색조건(API)",
+      "budget": 54545455,
+      "score": 61,
+      "grade": "B",
+      "reasons": [
+        "교육 일반 매칭",
+        "예산 적정 (3천만~5억)"
+      ],
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882531&bidPbancOrd=000",
+      "keywords": [
+        "양성"
+      ]
+    },
+    {
+      "keyword": "교육",
+      "task": "용역",
+      "number": "R26BK01880487-000",
+      "bidNtceNo": "R26BK01880487",
+      "bidNtceOrd": "000",
+      "category": "일반",
+      "title": "2027학년도 경산서부초등학교 초등돌봄·교육 맞춤형 및 선택형 교육 프로그램 운영 용역 2단계 [규격·가격 동시] 입찰 공고",
+      "agency": "경상북도경산교육청 경산서부초등학교",
+      "demandAgency": "경상북도경산교육청 경산서부초등학교",
+      "region": "전국",
+      "closeAt": "2026-12-28T16:00:00",
+      "postedAt": "2026-12-07T09:07:00",
       "method": "전자입찰",
       "industry": "기타자유업종",
       "matchedCodes": [
         "9999"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 409090909,
+      "budget": 219475000,
       "score": 60,
       "grade": "B",
       "reasons": [
         "교육 일반 매칭",
-        "고가치 발주기관: (재)서울경제진흥원",
         "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864124&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880487&bidPbancOrd=000",
       "keywords": [
         "교육"
       ]
     },
     {
-      "keyword": "교육",
+      "keyword": "AI",
       "task": "용역",
-      "number": "R26BK01865834-000",
-      "bidNtceNo": "R26BK01865834",
+      "number": "R26BK01883822-000",
+      "bidNtceNo": "R26BK01883822",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "[순천향대학교 산학협력단] 교육용 엣지 AI 개발 키트 구매",
-      "agency": "순천향대학교 산학협력단",
-      "demandAgency": "순천향대학교 산학협력단",
+      "title": "AI 스마트홈 GPU 서버 보안 장비(방화벽) 구매 및 설치",
+      "agency": "엔에이치엔 주식회사",
+      "demandAgency": "엔에이치엔 주식회사",
       "region": "전국",
-      "closeAt": "2026-12-09T10:00:00",
-      "postedAt": "2026-11-30T15:05:00",
+      "closeAt": "2026-12-15T10:00:00",
+      "postedAt": "2026-12-07T14:18:00",
       "method": "전자입찰",
       "industry": "기타자유업종",
       "matchedCodes": [
         "9999"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 26727273,
+      "budget": 27000000,
       "score": 58,
       "grade": "B",
       "reasons": [
         "AI 응용 사업 직접 매칭"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865834&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883822&bidPbancOrd=000",
       "keywords": [
-        "교육",
         "AI"
       ]
     },
     {
-      "keyword": "인공지능",
+      "keyword": "교육",
       "task": "용역",
-      "number": "R26BK01865444-000",
-      "bidNtceNo": "R26BK01865444",
+      "number": "R26BK01884510-000",
+      "bidNtceNo": "R26BK01884510",
       "bidNtceOrd": "000",
-      "category": "일반",
-      "title": "인공지능연구소 고성능 그래픽 처리 장치 구매",
-      "agency": "한경국립대학교 안성캠퍼스 산학협력단",
-      "demandAgency": "한경국립대학교 안성캠퍼스 산학협력단",
+      "category": "긴급",
+      "title": "[긴급] 2027년 충청남도교육청온돌봄센터 서산부춘 운영 위탁 용역",
+      "agency": "충청남도교육청 충청남도서산교육지원청",
+      "demandAgency": "충청남도교육청 충청남도서산교육지원청",
       "region": "전국",
-      "closeAt": "2026-12-08T10:00:00",
-      "postedAt": "2026-11-30T14:23:00",
+      "closeAt": "2026-12-18T11:00:00",
+      "postedAt": "2026-12-07T14:35:00",
       "method": "전자입찰",
       "industry": "기타자유업종",
       "matchedCodes": [
         "9999"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 26736364,
-      "score": 58,
-      "grade": "B",
-      "reasons": [
-        "AI 응용 사업 직접 매칭"
-      ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865444&bidPbancOrd=000",
-      "keywords": [
-        "인공지능"
-      ]
-    },
-    {
-      "keyword": "교육",
-      "task": "용역",
-      "number": "R26BK01860073-000",
-      "bidNtceNo": "R26BK01860073",
-      "bidNtceOrd": "000",
-      "category": "일반",
-      "title": "서울특별시교육청 디지털 배지 기반 (가칭)성장인증배지플랫폼 구축 용역",
-      "agency": "서울특별시교육청",
-      "demandAgency": "서울특별시교육청",
-      "region": "서울",
-      "closeAt": "2026-12-11T11:00:00",
-      "postedAt": "2026-11-30T15:06:00",
-      "method": "전자입찰",
-      "industry": "SW(컴퓨터관련서비스)",
-      "matchedCodes": [
-        "1468"
-      ],
-      "qualificationSource": "검색조건(API)",
-      "budget": 767509091,
+      "budget": 65490909,
       "score": 56,
       "grade": "B",
       "reasons": [
-        "교육 일반 매칭"
+        "교육 일반 매칭",
+        "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860073&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01884510&bidPbancOrd=000",
       "keywords": [
         "교육"
       ]
@@ -867,30 +790,31 @@
     {
       "keyword": "교육",
       "task": "용역",
-      "number": "R26BK01865033-000",
-      "bidNtceNo": "R26BK01865033",
+      "number": "R26BK01883214-000",
+      "bidNtceNo": "R26BK01883214",
       "bidNtceOrd": "000",
-      "category": "긴급",
-      "title": "[긴급] 2027년 경기도시흥교육지원청 정보시스템 통합유지관리 용역 2단계(규격 · 가격 동시) 입찰 공고",
-      "agency": "경기도교육청 경기도시흥교육지원청",
-      "demandAgency": "경기도교육청 경기도시흥교육지원청",
-      "region": "경기",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T14:32:00",
+      "category": "일반",
+      "title": "2027년도 대구교육정보서비스 북나비 응용SW 유지관리 사업",
+      "agency": "대구광역시교육청 대구미래교육연구원",
+      "demandAgency": "대구광역시교육청 대구미래교육연구원",
+      "region": "대구",
+      "closeAt": "2026-12-18T11:00:00",
+      "postedAt": "2026-12-07T15:21:00",
       "method": "전자입찰",
       "industry": "SW(컴퓨터관련서비스)",
       "matchedCodes": [
         "1468"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 56028182,
-      "score": 51,
-      "grade": "C",
+      "budget": 51949091,
+      "score": 55,
+      "grade": "B",
       "reasons": [
         "교육 일반 매칭",
+        "고가치 발주기관: 대구광역시교육청 대구미래교육연구원",
         "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865033&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883214&bidPbancOrd=000",
       "keywords": [
         "교육"
       ]
@@ -898,30 +822,93 @@
     {
       "keyword": "교육",
       "task": "용역",
-      "number": "R26BK01865180-000",
-      "bidNtceNo": "R26BK01865180",
+      "number": "R26BK01883889-000",
+      "bidNtceNo": "R26BK01883889",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "(재공고) [울산대학교 앵커사업단] 로컬 콘텐츠 큐레이션 교육체계 구축",
-      "agency": "울산대학교 산학협력단",
-      "demandAgency": "울산대학교 산학협력단",
-      "region": "울산",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T13:38:00",
+      "title": "글로벌교육원 강사 채용시스템 구축",
+      "agency": "덕성여자대학교",
+      "demandAgency": "덕성여자대학교",
+      "region": "전국",
+      "closeAt": "2026-12-21T14:00:00",
+      "postedAt": "2026-12-07T15:37:00",
+      "method": "전자입찰",
+      "industry": "SW(컴퓨터관련서비스)",
+      "matchedCodes": [
+        "1468"
+      ],
+      "qualificationSource": "검색조건(API)",
+      "budget": 39872727,
+      "score": 53,
+      "grade": "C",
+      "reasons": [
+        "교육 일반 매칭",
+        "예산 적정 (3천만~5억)"
+      ],
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883889&bidPbancOrd=000",
+      "keywords": [
+        "교육"
+      ]
+    },
+    {
+      "keyword": "교육",
+      "task": "용역",
+      "number": "R26BK01882386-000",
+      "bidNtceNo": "R26BK01882386",
+      "bidNtceOrd": "000",
+      "category": "일반",
+      "title": "울산공업고 스마트건설과 교육용 기자재 구매",
+      "agency": "조달청 부산지방조달청",
+      "demandAgency": "울산광역시교육청 울산공업고등학교",
+      "region": "부산",
+      "closeAt": "2026-12-16T10:00:00",
+      "postedAt": "2026-12-07T13:53:00",
       "method": "전자입찰",
       "industry": "기타자유업종",
       "matchedCodes": [
         "9999"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 45454545,
+      "budget": 109454545,
+      "score": 50,
+      "grade": "C",
+      "reasons": [
+        "교육 일반 매칭",
+        "고가치 발주기관: 조달청 부산지방조달청",
+        "예산 적정 (3천만~5억)"
+      ],
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882386&bidPbancOrd=000",
+      "keywords": [
+        "교육"
+      ]
+    },
+    {
+      "keyword": "교육",
+      "task": "용역",
+      "number": "R26BK01880980-000",
+      "bidNtceNo": "R26BK01880980",
+      "bidNtceOrd": "000",
+      "category": "일반",
+      "title": "[대학혁신지원사업] Clean 대학 교육환경 구축을 위한 원격업무지원(SSL-VPN)시스템 구축 구매",
+      "agency": "영남대학교",
+      "demandAgency": "영남대학교",
+      "region": "전국",
+      "closeAt": "2026-12-15T11:00:00",
+      "postedAt": "2026-12-07T09:06:00",
+      "method": "전자입찰",
+      "industry": "기타자유업종",
+      "matchedCodes": [
+        "9999"
+      ],
+      "qualificationSource": "검색조건(API)",
+      "budget": 181000000,
       "score": 48,
       "grade": "C",
       "reasons": [
         "교육 일반 매칭",
         "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865180&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880980&bidPbancOrd=000",
       "keywords": [
         "교육"
       ]
@@ -929,30 +916,30 @@
     {
       "keyword": "교육",
       "task": "용역",
-      "number": "R26BK01865543-000",
-      "bidNtceNo": "R26BK01865543",
+      "number": "R26BK01866633-000",
+      "bidNtceNo": "R26BK01866633",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "2026 지역상권육성사업(글로컬) 동명상권 AX  로컬 브랜딩,마케팅 교육 트랙 운영 용역",
-      "agency": "주식회사 광지주",
-      "demandAgency": "주식회사 광지주",
+      "title": "2027년 대법원 사법역사문화교육관 액화석유가스(LPG) 구매",
+      "agency": "대법원",
+      "demandAgency": "대법원",
       "region": "전국",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T14:44:00",
+      "closeAt": "2026-12-15T10:00:00",
+      "postedAt": "2026-12-07T08:02:00",
       "method": "전자입찰",
       "industry": "기타자유업종",
       "matchedCodes": [
         "9999"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 170727273,
-      "score": 48,
+      "budget": 126465048,
+      "score": 46,
       "grade": "C",
       "reasons": [
         "교육 일반 매칭",
         "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865543&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866633&bidPbancOrd=000",
       "keywords": [
         "교육"
       ]
@@ -960,29 +947,30 @@
     {
       "keyword": "교육",
       "task": "용역",
-      "number": "R26BK01864888-000",
-      "bidNtceNo": "R26BK01864888",
+      "number": "R26BK01883993-000",
+      "bidNtceNo": "R26BK01883993",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "경기도교육청특수교육원 리모델링공사 직접구매자재(냉난방기) 구매 및 설치",
-      "agency": "경기도교육청 경기도교육청특수교육원",
-      "demandAgency": "경기도교육청 경기도교육청특수교육원",
-      "region": "경기",
-      "closeAt": "2026-12-08T10:00:00",
-      "postedAt": "2026-11-30T11:39:00",
+      "title": "[앵커사업단]반도체 제조공정 및 장비 자동화 제어 실습 교육 용역",
+      "agency": "충북대학교산학협력단",
+      "demandAgency": "충북대학교산학협력단",
+      "region": "충북",
+      "closeAt": "2026-12-18T14:00:00",
+      "postedAt": "2026-12-07T13:37:00",
       "method": "전자입찰",
-      "industry": "기타자유업종",
+      "industry": "학술연구용역",
       "matchedCodes": [
-        "9999"
+        "1169"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 647345443,
-      "score": 41,
+      "budget": 45000000,
+      "score": 43,
       "grade": "C",
       "reasons": [
-        "교육 일반 매칭"
+        "교육 일반 매칭",
+        "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864888&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883993&bidPbancOrd=000",
       "keywords": [
         "교육"
       ]
@@ -990,29 +978,30 @@
     {
       "keyword": "교육",
       "task": "용역",
-      "number": "R26BK01865501-000",
-      "bidNtceNo": "R26BK01865501",
+      "number": "R26BK01882685-000",
+      "bidNtceNo": "R26BK01882685",
       "bidNtceOrd": "000",
       "category": "일반",
-      "title": "2026년 앵커사업 개방형 전문대 기반 성인친화 교육체계 개발 용역",
-      "agency": "김해대학교 산학협력단",
-      "demandAgency": "김해대학교 산학협력단",
-      "region": "전국",
-      "closeAt": "2026-12-11T10:00:00",
-      "postedAt": "2026-11-30T14:17:00",
+      "title": "[국제협력선도대학 육성지원사업]인도네시아 보건산업기술대학 치과기공학과 교육용 기자재 및 소모품 구입",
+      "agency": "대구보건대학산학협력단",
+      "demandAgency": "대구보건대학산학협력단",
+      "region": "대구",
+      "closeAt": "2026-12-15T10:00:00",
+      "postedAt": "2026-12-07T09:17:00",
       "method": "전자입찰",
       "industry": "기타자유업종",
       "matchedCodes": [
         "9999"
       ],
       "qualificationSource": "검색조건(API)",
-      "budget": 27272727,
-      "score": 33,
+      "budget": 127909091,
+      "score": 38,
       "grade": "C",
       "reasons": [
-        "교육 일반 매칭"
+        "교육 일반 매칭",
+        "예산 적정 (3천만~5억)"
       ],
-      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865501&bidPbancOrd=000",
+      "deepLink": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882685&bidPbancOrd=000",
       "keywords": [
         "교육"
       ]

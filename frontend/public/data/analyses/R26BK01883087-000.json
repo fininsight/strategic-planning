@@ -1,0 +1,1405 @@
+{
+  "bidNtceNo": "R26BK01883087",
+  "bidNtceOrd": "000",
+  "analyzedAt": "2026-12-07T15:54:20.582271",
+  "status": "completed",
+  "source": {
+    "fileName": "붙임1 입찰공고.pdf",
+    "pdfPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/붙임1 입찰공고.pdf",
+    "pageCount": 4,
+    "textLength": 4498,
+    "extractionMethod": "converted-pdf-text"
+  },
+  "attachments": [
+    {
+      "fileName": "붙임1 입찰공고.pdf",
+      "extension": ".pdf",
+      "size": 79735,
+      "kindCode": ""
+    },
+    {
+      "fileName": "붙임2 제안요청서(고성능 AI서버).hwp",
+      "extension": ".hwp",
+      "size": 88576,
+      "kindCode": ""
+    },
+    {
+      "fileName": "붙임3 기자재 및 비품 물품사양서.hwp",
+      "extension": ".hwp",
+      "size": 58880,
+      "kindCode": ""
+    },
+    {
+      "fileName": "붙임4 계약 관련 제출서류(대학 소정양식).hwp",
+      "extension": ".hwp",
+      "size": 59392,
+      "kindCode": ""
+    },
+    {
+      "fileName": "붙임5 영남이공대학교 사업자등록증.pdf",
+      "extension": ".pdf",
+      "size": 316979,
+      "kindCode": ""
+    }
+  ],
+  "documents": [
+    {
+      "id": "0",
+      "attachmentKey": "118697eb7c0d945147cca619",
+      "fileName": "붙임1 입찰공고.pdf",
+      "extension": ".pdf",
+      "docType": "입찰공고문",
+      "viewerType": "pdf",
+      "fileUrl": "/api/notices/R26BK01883087/000/files/0",
+      "originalFileUrl": "/api/notices/R26BK01883087/000/original-files/0",
+      "pdfUrl": "/api/notices/R26BK01883087/000/files/0",
+      "filePath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/붙임1 입찰공고.pdf",
+      "viewerPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/붙임1 입찰공고.pdf",
+      "pdfPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/붙임1 입찰공고.pdf",
+      "pageCount": 4,
+      "textLength": 4498,
+      "extractionMethod": "converted-pdf-text",
+      "extractionError": "",
+      "viewerError": "",
+      "documentText": "입 찰 공 고\n【입찰공고 번호: 구매 공고 제2026-19호】\n1. 입찰에 부치는 사항\n 가. 입찰건명: 대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업\n 나. 용역내용: 자세한 과업 범위 등은 [붙임] 제안 요청서 참조\n 다. 용역기간: 계약일로부터 30주(별도 협의)\n 라. 추정금액: 금726,000,000원(금칠억이천육백만원), 부가세 포함\n2. 입찰방법: 제한경쟁입찰, 협상에 의한 계약\n 가. 1단계: 제안서 평가 + 입찰가격 평가 / 2단계: 적격업체 중 고득점 순 협상 및 낙찰(계약)\n 나. 협상에 의한 계약으로 제안서 심사 및 가격심사 결과 최고점을 득한 사업자를 우선협상 \n대상자로 선정 후 원활한 협상이 이루어질 경우 낙찰자로 선정함\n \n3. 입찰 추진일정\n추 진 내 역 일 시 장소 또는 방법 등 비 고\n입찰공고 2026.12.7.(월) ~ 2027.1.18.(월) 우리 대학교 홈페이지 게시 G2B(나라장터)\n입찰참가신청서 접수\n(입찰등록 및 제안서 제출)\n2027.1.18.(월)\n12:00까지\n 본관 8층 사무국 총무팀\n - 제출시한 엄수\n - (사용)인감 지참\n제안서 발표평가 2027.1.18.(월) 14:00 ~ 본관10층 회의실(시한엄수) (발표평가 순서 별도 통보)\n가격 평가 및 협상 2027.1.18.(월) 16:00 G2B(나라장터) 전자입찰\n계약체결 2027.1.20.(수)예정 <낙찰업체 개별 연락> 본관 8층 사무국 총무팀 계약관련 추가 서류 제출\n당 계약사업 진행 계약체결 후 해당부서와 협의\n ※ 본 일정은 우리 대학 사정에 의하여 다소 변경될 수 있음.\n4. 주요공지사항\n 가. 본 입찰의 가격입찰은 전자입찰로만 가능하며, 공고 마감일시까지 가격입찰서를 제출한 입찰자만 \n제안서를 제출할 수 있음\n 나. 가격개찰 일시 및 장소\n 1) 일시: 제안서 평가 후 개찰\n 2) 장소: 국가종합전자조달시스템(나라장터)\n 다. 낙찰자가 면세요건에 해당하는 경우 낙찰금액에서 부가가치세 상당액을 차감한 금액으로 \n계약하므로, 면세업자인 경우에도 부가가치세 상당액을 포함하여 투찰하여야 함\n5. 입찰참가자격 \n 가. 「국가를 당사자로 하는 계약에 관한 법률」제27조 규정에 의거 부정당업자가 아닌 자로 \n같은 법 시행령 제12조 및 같은 법 시행규칙 제14조의 규정에 의한 입찰 참가자격 요건을 \n갖춘 자로 조달청 입찰참가자격 등록된 업체\n 나. 「중소기업기본법」제2조에 따른 중소기업자 또는「소상공인 보호 및 지원에 관한 법률」\n제2조에 따른 소상공인으로서「중소기업 범위 및 확인에 관한 규정」에 따라 발급된 중소\n기업 또는 소상공인확인서를 소지한 업체(단,「중소기업제품 구매촉진 및 판로지원에 관한 \n법률 시행령」제2조의3 제2호에 해당하는 비영리법인은 입찰참여 가능)\n ※ 상기 중소기업 또는 소상공인확인서는 입찰마감일까지 발급된 것으로 유효기간 내에 있어야 \n하며 중소기업공공구매 종합정보망(http://www.smpp.go.kr)에서 확인이 되지 않을 경우 입찰 \n참가자격이 없음\n 다. 대학의 입찰·계약규정 및 공고에서 정한 등록요건을 충족하고 입찰참가 제한 중에 있지 \n아니한 업체로서, 본 과업의 공급·설치·통합·지원을 이행할 수 있어야 함.\n 라. 고성능 AI 서버의 정품 공급과 제조사 또는 적법한 지원경로를 통한 3년 기술지원을 입증\n할 수 있어야 함.\n 마. 기타 제한 법령 및 영남이공대학교 내규에 저촉이 없는 업체\n 바. 공동도급 입찰 참여 및 하도급 불허\n6. 입찰 관련 구비서류: 아래의 순서로 당일 입찰 참가에 하자가 없도록 빠짐없이 준비 요망\n 가. 입찰참가등록 관련 제출서류(제안요청서 및 별지서식 참조)\n 1) 입찰참가신청서 1부.\n 2) 입찰보증금(입찰견적 금액의 5/100 이상에 해당하는 입찰이행보증보험증권) 1부.\n 3) 사업자등록증 1부.\n 4) (법인)등기부등본 1부.(해당업체에 한함)\n 5) 인감증명서 1부.\n 6) 사용인감계 1부.\n 7) 국세 및 지방세 완납증명서 각 1부.\n 8) 서약서 1부.\n 9) 정보비공개 동의서 1부.\n 10) 청렴계약이행서약서 1부.\n 11) 개인정보 수집·이용 동의서 1부.\n 12) 입찰참가자 자격 확인을 위한 4대 보험 중 어느 하나 가입 증명서 또는 법인의 경우 \n등기부등본에 등재된 임원 증명자료 \n 13) 입찰대리인 위임장 1부.(해당업체에 한함)\n 나. 제안서 및 기타 제출서류(제안요청서 및 별지서식 참조)\n 1) 제안서(업체 제안서 심사평가용 / A4 30페이지 내외) 9부, 파일수록 USB 1매.\n ※ [붙임] 제안요청서를 참고하여 작성할 것\n ※ 제안서 내용을 객관적으로 입증할 수 있는 관련 자료는 제안서의 별첨 자료로 제출\n 2) 제안업체 일반현황 및 연혁 1부.\n 3) 신용평가등급확인서 1부.\n 4) 업무수행 조직 및 인원현황 1부.\n 5) 참여인력 이력사항 1부.\n 6) 유사분야 사업실적 1부.\n 7) 입찰가격제안서 원본(봉인·날인, 세부 견적서 포함) 1부.\n ※ 필히 국가종합전자조달시스템(나라장터)에도 가격입찰서 제출\n 8) 제안발표자 인적사항 1부.\n 다. 계약시 구비서류 \n 1) 위탁운영 용역계약서(우리 대학교 소정양식) \n 2) 계약보증금(계약금액의 10/100 이상에 해당하는 계약이행보증보험증권) \n ※ 계약대상자가 계약상의 의무를 이행하지 아니할 때는 계약보증금을 대학에 귀속함.\n 3) 가격협상 합의서(대학 소정양식): 가격협상 시 작성\n 4) 낙찰(계약)금액과 일치하는 최종 세부 견적서 1부.\n7. 입찰보증금의 귀속: 낙찰자가 소정의 기일 내에 계약을 체결하지 아니할 때는 당해 입찰보증금을 \n대학에 귀속함.\n8. 입찰의 무효: 「국가를 당사자로 하는 계약에 관한 법률 시행규칙」제44조 준용\n9. 평가방법 및 협상대상자 선정방법\n 가. 입찰방법: 제한경쟁입찰,협상에 의한 계약\n 나. 평가방법: 제안서 평가점수(80점) + 입찰 가격점수(20점)을 합산하여 최고득점자를 1순위 \n우선협상대상자로 선정한다. 단, 제안서 평가점수가 배점한도(80점)의 85%(68점) \n미만인 자는 협상에서 제외한다.\n 다. 우선협상대상자와 예정가격 이하 협상을 통하여 계약을 체결하며, 협상이 이뤄지지 않을 \n경우 차순위자와 협상하여 계약을 체결한다.\n 라. 합산 점수가 동일한 업체가 2인 이상일 때에는 제안서 평가점수가 높은 업체를 선순위 \n우선협상대상자로 결정하되 제안서 평가점수도 동일한 경우에는 정성 평가점수가 높은 \n점수를 얻은 자를 우선순위로 한다. 정성 평가점수가 동일한 경우에는 세부평가 항목 \n중 배점이 큰 항목에서 높은 점수를 얻은자를 우선순위자로 함.\n 마. 입찰자별로 평가위원의 평가점수 중 최저와 최고점수를 제외(최저 또는 최고 점수가 2개 \n이상일 때는 이중 하나만 제외)한 후 나머지 평가점수를 산술평균하여 최종 평가점수를 \n부여함. 단, 평가점수가 소수점 이하가 있는 경우에는 소수점 셋째 자리에서 반올림 함.\n 바. 협상 적격자가 없는 경우에는 재공고를 함\n 사. 제안서 평가에 참가하지 않을 경우 협상 대상자에서 제외될 수 있음\n10. 제안서 평가항목 및 배점, 입찰가격 산식: [붙임] 제안요청서 참조\n11. 본 용역 제안요청서에 명기되지 않은 사항으로서 우리 대학교 총장이 필요하다고 인정하는 \n경우에는 「국가를 당사자로 하는 계약에 관한 법률」 관련 규정을 준용함.\n12. 입찰 관련 서류 배부처: 우리 대학교 사무국 총무팀(본관 8층)\n13. 기타사항\n 가. 본 용역의 입찰은 총액입찰로서 모두 부가가치세를 포함한 가격으로 산정하여야 함.\n 나. 입찰 참가자는 입찰 참가 전에 입찰에 관한 제반사항을 숙지하여야 하며, 이를 숙지하지 \n 못한 책임은 입찰참가자에게 있음. \n 다. 계약 체결 후 제안서에 대한 소유권․저작권 및 제2차적 저작권 등 일체의 권리는 영남이공\n대학교에 귀속됨\n 라. 심사 전․후 평가 위원과 입찰 참가 업체가 어떠한 형태로든 관련되어서는 안 되며 이를 어길 \n경우 실격 처리할 수 있음\n 마. 모든 제안업체는 담합 행위 또는 공정성과 투명성을 저해하거나 심사에 영향을 미칠 어떠한 \n행위도 금지하며 허위서류 제출 등 부정한 방법으로 응모한 경우 실격 처리됨\n 바. 제안서 내용 등과 관련하여 제3자의 저작권을 침해한 사항이 발생할 경우에는 제안사에게 \n일체의 책임이 있음\n 사. 제안서에 대한 해석상의 차이가 있을 경우 상호 협의하되, 조정이 불가능하다고 판단될 \n경우에는 영남이공대학교의 결정에 따라야 함\n 아. 제출된 제안서는 일체 반환되지 않으며 평가결과 세부내용도 공개하지 않음\n 자. 가격협상에 의해 최종 낙찰된 업체는 본교에 가격협상합의서(대학소정양식) 및 최종 \n세부견적서를 제출.\n 차. 보증보험증권 발행시 피보험자, 계약 및 납품 후 세금계산서 발행은 영남이공대학교 \n산학협력단(514-82-09525)으로 할 것.\n 카. 본 입찰 관련 기타 자세한 사항은 사무국 총무팀(053-650-9163)으로 문의하시고, 제안서 \n및 기타 위탁운영 용역 내용에 관한 문의는 AID사업단(053-650-9191)으로 문의하여 주시기 \n바랍니다.\n 타. 본 입찰공고는 입찰유의서로 갈음함. \n위와 같이 공고함.\n2026년 12월 7일\n영 남 이 공 대 학 교 총 장",
+      "analysis": {
+        "docType": "입찰공고문",
+        "summary": "가.",
+        "checklist": [
+          "가. 「국가를 당사자로 하는 계약에 관한 법률」제27조 규정에 의거 부정당업자가 아닌 자로 \n같은 법 시행령 제12조 및 같은 법 시행규칙 제14조의 규정에 의한 입찰 참가자격 요건을 \n갖춘 자로 조달청 입찰참가자격 등록된 업체\n 나. 「중소기업기본법」제2조에 따른 중소기업자 또는「소상공인 보호 및 지원에 관한 법률」\n제2조에 따른 소상공인으로서「중소기업 범위 및 확인에 관한 규정」에 따라 발급된 중소\n기업 또는 소상공인확인서를 소지한 업체(단,「중소기업제품 구...",
+          "제출 서류, 제출 방식, 마감 시간 확인",
+          "원문 PDF와 나라장터 공고 상세 정보 대조"
+        ],
+        "scoreTable": [
+          {
+            "item": "배점표/평가기준",
+            "detail": "및 배점, 입찰가격 산식: [붙임] 제안요청서 참조\n11. 본 용역 제안요청서에 명기되지 않은 사항으로서 우리 대학교 총장이 필요하다고 인정하는 \n경우에는 「국가를 당사자로 하는"
+          }
+        ],
+        "analysisSource": "rule"
+      }
+    },
+    {
+      "id": "1",
+      "attachmentKey": "bd729695c85cd25031118796",
+      "fileName": "붙임2 제안요청서(고성능 AI서버).hwp",
+      "extension": ".hwp",
+      "docType": "제안요청서",
+      "viewerType": "pdf",
+      "fileUrl": "/api/notices/R26BK01883087/000/files/1",
+      "originalFileUrl": "/api/notices/R26BK01883087/000/original-files/1",
+      "pdfUrl": "/api/notices/R26BK01883087/000/files/1",
+      "filePath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/붙임2 제안요청서(고성능 AI서버).hwp",
+      "viewerPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/converted/붙임2 제안요청서(고성능 AI서버).pdf",
+      "pdfPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/converted/붙임2 제안요청서(고성능 AI서버).pdf",
+      "pageCount": 30,
+      "textLength": 6026,
+      "extractionMethod": "converted-pdf-text",
+      "extractionError": "",
+      "viewerError": "",
+      "documentText": "[ AI · AI ]\n2026. 11.\n \nⅠ \n○ AI · · AI·DX\n .\n○ Local LLM · · X+AI \n GPU GPU .\n○ · \n .\n○ AI·DX , , PBL, AI Academy \n .\n○ · , , AI \n , , .\nⅡ \n : AI · AI \n : 30 ( )\n : \n : , \n- · \n 43 ( ) \n- \n \n \n( \n \n \n )\n⇒\n \n \n \n \n \n⇒\n \n \n \n \n \n⇒\n \n \n \n \n \n \n \n⇒\n \n \n \n \n⇒\n \n \n \n \n⇒\n \n \n \n \n \n \n : (80 ) + (20 )\nⅢ \n1. \n . AI \n- GPU 8 , GPU 1,440GB AI 1 .\n- B200 · GPU , \n .\n- · · · .\n . \n- · · · · · · .\n- , , , , , , · .\n- OS, GPU , AI · · , · .\n . · \n- · , , , .\n- · \n .\n . · · \n- , GPU , · , , · .\n- · .\n- 3 . · \n .\n2. \n \n -ECR · · · · 9\n -SFR · · · 5\n -PER · · 3\n -SIR 2\n -DAR · 2\n -TER · 2\n -SER · 2\n -QUR · 2\n -COR · 2\n -PMR · · 3\n –PSR · · 3\n \n3. \n \n1\n \nECR-001 \n2 ECR-002 GPU GPU \n3 ECR-003 GPU \n4 ECR-004 CPU \n5 ECR-005 \n6 ECR-006 \n7 ECR-007 · · \n8 ECR-008 \n9 ECR-009 AI \n10\n \nSFR-001 AI · \n11 SFR-002 GPU \n12 SFR-003 \n13 SFR-004 API \n14 SFR-005 \n15\n \nPER-001 \n16 PER-002 · \n17 PER-003 \n18\n \nSIR-001 \n19 SIR-002 \n20\n \nDAR-001 · · \n21 DAR-002 \n22\n \nTER-001 · \n23 TER-002 \n24\n \nSER-001 · · \n25 SER-002 \n26\n \nQUR-001 · \n27 QUR-002 \n28\n \nCOR-001 \n29 COR-002 \n30\n \nPMR-001 \n31 PMR-002 · \n32 PMR-003 \n33 PSR-001 · \n 34 PSR-002 3 \n35 PSR-003 \n4. \n . (ECR)\n \n ECR-001\n \n \n \n AI 1 \n \n○ GPU 8 1 . · · \n(BOM)· · .\n○ \n . .\n○ · .\n \n ECR-002\n GPU GPU \n \n \n B200 8GPU \n \n○ NVIDIA Blackwell B200 GPU 8 · \n .\n○ GPU 180GB , 1,440GB HBM3e \n . 64TB/s .\n○ FP8 72 PFLOPS FP4 144 PFLOPS \n · · · . \n .\n○ CUDA · · . \n · .\n \n ECR-003\n GPU \n \n \n 8GPU · \n \n○ NVLink/NVSwitch . NVSwitch\n2 , GPU 14.4TB/s .\n○ · , ·GPU · .\n○ 8GPU collective , PCIe \n .\n \n ECR-004\n CPU \n \n \n GPU \n \n○ CPU 2 , 112 . Xeon Platinum\n8570 2 CPU .\n○ 2TB , ECC 4TB .\n○ , · , .\n \n ECR-005\n \n \n \n OS \n \n○ OS NVMe SSD 1.9TB 2 , NVMe SSD 3.84TB 8 \n .\n○ 30.72TB \n .\n○ OS , SSD · .\n○ · \n .\n \n ECR-006\n \n \n \n · · \n \n○ ConnectX-7 400Gb/s 8 , BlueField-3\n DPU 2 ( ) · .\n○ 10Gb/s RJ45 NIC, 100Gb/s Ethernet NIC RJ45 BMC \n .\n○ , · \n·InfiniBand/Ethernet .\n○ · · · . 400Gb/s \n .\n \n ECR-007\n · · \n \n \n \n \n○ . 10U, 444×482.2×897.1mm,\n142.4kg .\n○ 14.3kW · , , , \n · .\n○ , · · · ·PDU· \n . PSU .\n○ · · · .\n \n ECR-008\n \n \n \n ·AI \n \n○ NVIDIA DGX OS/Ubuntu OS, GPU ,\nCUDA, · .\n○ NVIDIA AI Enterprise Mission Control/Run:ai \n .\n○ AI , · , · , · \n . .\n○ . ·GPU · \n· · 3 .\n \n ECR-009\n AI \n \n \n AI · · \n \n○ 19 1 · . \n42U , · .\n○ · · , , \n . · \n , .\n○ 1,000kg , ·PDU· \n . .\n○ · , , , , \n . · , \n .\n○ · .\n · · .\n○ PDU \n . · · · · , \n . \n · .\n○ · , , \n .\n○ · · , , · . \n·PDU· , · · \n .\n○ , , , , \n , ·PDU , , .\n . (SFR)\n \n SFR-001\n AI · \n \n \n · \n \n○ PyTorch , Python, JupyterLab SSH \n .\n○ · · .\n○ , , .\n \n SFR-002\n GPU \n \n \n \n \n○ · · .\n○ GPU , · , · . · \n .\n○ . GPU \n ·SW .\n \n SFR-003\n \n \n \n Local LLM \n \n○ 1 GPU GPU \n .\n○ · · LoRA/QLoRA · \n · .\n○ , , , , GPU . \n .\n \n SFR-004\n API \n \n \n \n \n○ vLLM 1 API \n .\n○ · · , , .\n○ · . · \n · .\n \n SFR-005\n \n \n \n \n \n○ GPU · · · , CPU· · · \n .\n○ GPU/ · · .\n○ · · \n .\n . (PER)\n \n PER-001\n \n \n \n \n \n○ · · .\n○ · · · · · ·GPU · · \n· .\n○ . \n .\n \n PER-002\n · \n \n \n · \n \n○ GPU · (tokens/s), (TTFT), \n .\n○ GPU .\n○ · PFLOPS \n .\n \n PER-003\n \n \n \n \n \n○ 8GPU AI 24 .\n○ , GPU· , . · ·\n · .\n○ · \n .\n . (SIR)\n \n SIR-001\n \n \n \n · \n \n○ · IP· · · \n .\n○ . 400Gb/s \n .\n○ · · · \n .\n \n SIR-002\n \n \n \n \n \n○ BMC, SSH .\n○ · · \n .\n○ · · \n .\n . (DAR)\n \n DAR-001\n · · \n \n \n \n \n○ · · · · · .\n○ · · .\n○ · · \n .\n \n DAR-002\n \n \n \n \n \n○ OS , · , , · · ·\n .\n○ , · \n .\n○ 1 \n .\n . (TER)\n \n TER-001\n · \n \n \n \n \n○ 35 · · · · · · \n .\n○ .\n○ , \n .\n \n TER-002\n \n \n \n \n \n○ BOM · · , 8GPU · · , · · , · ·\n · .\n○ . .\n○ · .\n . (SER)\n \n SER-001\n · · \n \n \n AI \n \n○ , , , , \n .\n○ BMC· .\n○ · , API \n .\n○ API · · · \n · .\n \n SER-002\n \n \n \n \n \n○ , · , · .\n○ · · · 3 .\n○ · . \n .\n . (QUR)\n \n QUR-001\n · \n \n \n \n \n○ , · , .\n○ · ·OS·AI .\n○ · .\n \n QUR-002\n \n \n \n \n \n○ - - - - .\n○ · · · .\n○ .\n . (COR)\n \n COR-001\n \n \n \n \n \n○ · · · .\n○ · , · · \n .\n○ . \n .\n○ · · \n .\n \n COR-002\n \n \n \n 3 \n \n○ SW· · \n .\n○ · .\n○ · · · · · \n . 3 \n .\n○ 3 .\n . (PMR)\n \n PMR-001\n \n \n \n \n \n○ · ·AI SW· · .\n○ · · · .\n○ .\n \n PMR-002\n · \n \n \n \n \n○ 10 · · · · · · · \n .\n○ GPU . · · \n .\n○ , . \n .\n \n PMR-003\n \n \n \n \n \n○ · · · · · .\n○ , · · · .\n○ .\n . (PSR)\n \n PSR-001\n · \n \n \n \n \n○ 8 , 8 .\n○ · , · , , , · · .\n○ , , , API, · \n .\n○ , , · · .\n \n PSR-002\n 3 \n \n \n · \n \n○ 3 · SW · \n . \n .\n○ · · · · \n .\n○ 24 . 4 \n , .\n○ · . 24 · \n .\n○ , , ( 2 , ), \n4~5 · . · .\n \n PSR-003\n \n \n \n \n \n○ 30 .\n○ , · , .\n○ · \n · · .\nⅣ \n1. \n AID \n \n \n2. \n (AID ) , , , · \n ( ) \n ( ) · · \n3. ( , , )\n’26.12 ’27.1 ’27.7 ’27.7 ‘27.7 \n \n( )\n \n \n · · \nⅤ \n1. \n , \n .\n , \n , \n \n , \n \n2. \n · · · · \n .\n , · · \n .\n . \n · .\n3. \n · · . · · \n .\n · · . \n .\n · · · .\n4. · · \n · · · · \n .\n · , \n .\n , · · · .\n · . \n 3 .\nⅥ \n1. \n · \n , · · · .\n AI 3 \n .\n \n2. \n \n- (80 ) (20 ) (100 ) , \n 85% \n- \n , , \n \n- 7 ( ) \n- 1 1 , \n \n \n- , , \n , \n- \n \n- , \n , \nⅦ \n1. \n ( )\n- : PPT 30 ( A4 ), \n .( , \n ) \n , \n , 5\n \n , \n \n , \n \n , , \n \n , \n \n \n \n \n , .\n“ , , .” \n , \n \n \n \n2. \n ․ ․ \n , \n , \n \n , \n \n3. \n : “ ” \n \n- 9 \n- ( ) 1 \n- 1 \n- 1 \n- “ ” \n ( 1 ) USB 1 \n4. \n ( 1 ,\n 1 )\n , \n .\n \n- PT : \n- PT : 30 ( 10 )\n5. ( )\n \nⅠ. \n1. \n2. \n3. \n4. \n , ,\n , \nⅡ. \n1. \n2. \n3. \n4. 3 \n ( , , )\n , \n , ( )\n ( )\n 3 \n( / )\nⅢ. \n1. /SW \n‧ BOM, , , , · \n , · , · , · \n2. · \n3. · \n ·GPU , · · , · \nⅣ. \n1. \n2. \n3. \n \n \n \n \nⅤ. \n 1 \n \n \nA B C D E\n \n \n(80 )\n \n \n \n \n , , \n \n ( \n )\n \n \n10 10 9 8 7 6 \n \n \n , ,\n \n , \n ( )\n10 10 9 8 7 6 \n \n \n \n20 20 18 16 14 12 \n \n \n \n10 10 9 8 7 6 \n \n \n \n5 5 4 3 2 1 \n \n \n , \n15 15 13 11 9 7 \n \n 3 \n \n5 5 3 2 1 - \n 5 5 4.5 4 3.5 - \n \n \n(20 )\n \n \n \n \n \n20\n 100\n※ A: (100%), B: (90%), C: (80%), D: (70%), E: (60%)\n 2 \n : 5 \n- : 80 \n- \n \n \n5 10 15 20 \nA ( ) 5 10 15 20\nB ( ) 4 9 13 18\nC ( ) 3 8 11 16\nD ( ) 2 7 9 14\nE ( ) 1 6 7 12\n \n- 3 (5 )\n ( ) \n \n( 3 )\n \n \n5 A 5\n3 ~5 B 3\n1 ~3 C 2\n1 D 1\n* 3 ( ) \n* 3 GPU AI · · · \n . B200 . PC· , GPU \n , · . .\n* ( ) \n* , \n- : (5 )\n \n \n \n \n \n \n \n \n \nAAA, AA+, AA0, AA-\nA+, A0, A-, BBB+,\nBBB0\nA1, A2+, A20,\nA2-, A3+,A30\nAAA, AA+, AA0, AA-,\nA+, A0, A-, BBB+,\nBBB0\nA 5\nBBB-, BB+, BB0, BB- A3-, B+, B0\nBBB-, BB+,\nBB0, BB-\nB 4.5\nB+, B0, B- B- B+, B0, B- C 4\nCCC+ C CCC+ D 3.5\n* 4 1 1 335 3 \n , ,\n , \n . , , \n .\n* ‘ ’ , \n .\n* \n .\n ( )\n \n “ AI · AI \n ” .\n1. .\n2. .\n3. \n .\n4. .\n2026 \n :\n :\n :\n : ( )",
+      "analysis": {
+        "docType": "제안요청서",
+        "summary": "[ AI · AI ]\n2026. 11.\n \nⅠ \n○ AI · · AI·DX\n .\n○ Local LLM · · X+AI \n GPU GPU .\n○ · \n .\n○ AI·DX , , PBL, AI Academy \n .\n○ · , , AI \n , , .\nⅡ \n : AI · AI \n : 30 ( )\n : \n : , \n- · \n 43 ( ) \n- \n \n \n( \n \n \n )\n⇒\n \n \n \n \n \n⇒\n \n \n \n \n \n⇒\n \n \n \n \n \n \n \n⇒\n \n \n \n \n⇒\n \n \n \n \n⇒\n \n \n \n \n \n \n : (80 ) + (20 )\nⅢ \n1. \n . AI \n- GPU 8 , GPU 1,440GB AI 1 .\n- B200 · GPU , \n .\n- ·...",
+        "checklist": [
+          "입찰 참가 자격 및 제한 조건 확인",
+          "제출 서류, 제출 방식, 마감 시간 확인",
+          "원문 PDF와 나라장터 공고 상세 정보 대조"
+        ],
+        "scoreTable": [
+          {
+            "item": "배점표/평가기준",
+            "detail": "문서 내 평가항목 또는 배점표 확인 필요"
+          }
+        ],
+        "analysisSource": "rule"
+      }
+    },
+    {
+      "id": "2",
+      "attachmentKey": "31fc3c4a2a5dcccd2f6764a5",
+      "fileName": "붙임3 기자재 및 비품 물품사양서.hwp",
+      "extension": ".hwp",
+      "docType": "첨부서류",
+      "viewerType": "pdf",
+      "fileUrl": "/api/notices/R26BK01883087/000/files/2",
+      "originalFileUrl": "/api/notices/R26BK01883087/000/original-files/2",
+      "pdfUrl": "/api/notices/R26BK01883087/000/files/2",
+      "filePath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/붙임3 기자재 및 비품 물품사양서.hwp",
+      "viewerPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/converted/붙임3 기자재 및 비품 물품사양서.pdf",
+      "pdfPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/converted/붙임3 기자재 및 비품 물품사양서.pdf",
+      "pageCount": 3,
+      "textLength": 1496,
+      "extractionMethod": "converted-pdf-text",
+      "extractionError": "",
+      "viewerError": "",
+      "documentText": "“ ”\n2026. 11.\n \n1. \n . : AI · AI \n . : 1 \n . : AI 1 \n . \n1) (Local LLM) · · \n2) · \n3) AI AI \n . \n1) sLLM/LLM , (Fine-tuning), \n \n2) AI·DX , , PBL \n \n3) AI Academy, · · AI \n2. \n . : AI · AI \n \nGPU 8x NVIDIA Blackwell GPUs\nGPU Memory 1,440GB total, 64TB/s HBM3e bandwidth\nPerformance 72 petaFLOPS FP8 training and 144 petaFLOPS FP4 inference\nNVIDIA®\nNVSwitch™\n2x\nNVIDIA NVLink\nBandwidth\n14.4 TB/s aggregate bandwidth\nSystem Power\nUsage\n~14.3kW max\nCPU\n2 Intel® Xeon® Platinum 8570 Processors\n112 Cores total, 2.1 GHz (Base),\n4 GHz (Max Boost)\nSystem Memory 2TB, configurable to 4TB\nNetworking\n4x OSFP ports serving 8x single-port NVIDIA ConnectX-7 VPI\n>Up to 400Gb/s NVIDIA InfiniBand/Ethernet\n2x dual-port QSFP112 NVIDIA BlueField-3 DPU\n>Up to 400Gb/s InfiniBand/Ethernet\nManagement\nNetwork\n10Gb/s onboard NIC with RJ45\n100Gb/s dual-port ethernet NIC\nHost baseboard management controller (BMC) with RJ45\nStorage\nOS: 2x 1.9TB NVMe M.2\nInternal storage: 8x 3.84TB NVMe U.2\nSoftware\nNVIDIA AI Enterprise – Optimized AI Software\nNVIDIA Mission Control – AI Data Center Operations and Orchestration with\nNVIDIA Run:ai Technology\nNVIDIA DGX OS / Ubuntu – Operating System\nRack Units (RU) 10 RU\nSystem\nDimensions\nHeight: 17.5in (444mm)\nWidth: 19.0in (482.2mm)\nLength: 35.3in (897.1mm)\nOperating\nTemperature\n5–30°C (41–86°F)\nEnterprise\nSupport\nThree-year Enterprise Business-Standard Support for hardware and software\n24/7 Enterprise Support portal access\nLive agent support during local business hours\n .",
+      "analysis": {
+        "docType": "첨부서류",
+        "summary": "“ ”\n2026. 11.\n \n1. \n . : AI · AI \n . : 1 \n . : AI 1 \n . \n1) (Local LLM) · · \n2) · \n3) AI AI \n . \n1) sLLM/LLM , (Fine-tuning), \n \n2) AI·DX , , PBL \n \n3) AI Academy, · · AI \n2. \n . : AI · AI \n \nGPU 8x NVIDIA Blackwell GPUs\nGPU Memory 1,440GB total, 64TB/s HBM3e bandwidth\nPerformance 72 petaFLOPS FP8 training and 144 petaFLOPS FP4 inference\nNVIDIA®\nNVSwitch™\n2x...",
+        "checklist": [
+          "입찰 참가 자격 및 제한 조건 확인",
+          "제출 서류, 제출 방식, 마감 시간 확인",
+          "원문 PDF와 나라장터 공고 상세 정보 대조"
+        ],
+        "scoreTable": [
+          {
+            "item": "배점표/평가기준",
+            "detail": "문서 내 평가항목 또는 배점표 확인 필요"
+          }
+        ],
+        "analysisSource": "rule"
+      }
+    },
+    {
+      "id": "3",
+      "attachmentKey": "1dad903da5c89b6b176d0c59",
+      "fileName": "붙임4 계약 관련 제출서류(대학 소정양식).hwp",
+      "extension": ".hwp",
+      "docType": "첨부서류",
+      "viewerType": "pdf",
+      "fileUrl": "/api/notices/R26BK01883087/000/files/3",
+      "originalFileUrl": "/api/notices/R26BK01883087/000/original-files/3",
+      "pdfUrl": "/api/notices/R26BK01883087/000/files/3",
+      "filePath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/붙임4 계약 관련 제출서류(대학 소정양식).hwp",
+      "viewerPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/converted/붙임4 계약 관련 제출서류(대학 소정양식).pdf",
+      "pdfPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/converted/붙임4 계약 관련 제출서류(대학 소정양식).pdf",
+      "pageCount": 15,
+      "textLength": 900,
+      "extractionMethod": "converted-pdf-text",
+      "extractionError": "",
+      "viewerError": "",
+      "documentText": "2026-19 \n AI · AI \n \n 2027 1 18 ( ), 14:00 ~ / 10 \n \n , \n※ 1 : + / 2 : ( )\n \n \n \n \n \n( )\n : ( ) (H.P)\n \n( )\n \n \n .\n2026. . .\n : \n :\n : [ ]\n \n \n \n \n \n : :\n \n ~ \n- \n·\n·\n·\n- \n·\n·\n- \n· \n· \n \n \n \n ( ) \n* : ( )\n※ \n \n1. \n2. \n \n ( ) \n \n \n \n \n \n \n( ) \n \n1. \n2. 3 \n3. \n4. \n5. \n6. \n \n1. \n2. \n3. \n4. \n5. \n6. \n7. \n .\n20 \n :\n :\n : ( )\n \n20 \n :\n :\n : ( )\n \n AI · AI \n \n ( ), V.A.T \n \nо о о\nо о о\n \nо о о\n V.A.T \n V.A.T \n .\n : \n20 \n : \n \n \n ( ) \n \n \n “ AI · AI \n ” , .\n- -\n . , \n .\n . \n .\n . , \n · .\n2026 \n : ( )\n \n※ \n \n “ AI · AI \n ” 3 \n .\n2026. . .\n ( ):\n :\n : ( )\n :\n \n \n ( ) \n \n \n .\n1. :\n2. :\n3. : ( )\n4. :\n2026 \n \n \n \n , \n \n1. , , \n .\n2. , · · \n .\n , \n , \n , · \n .\n2026 \n :\n : ( )\n \n · \n · ( ) \n · . , .\n▶ \n · · \n , \n \n( , )\n \n \n , , \n \n \n \n \n1. \n□ □ \n2. \n□ □ \n※ · , .\n2026 \n : \n : ( )\n \n \n :\n :\n ( ) :\n :\n :\n :\n ( ) \n .\n2026 \n \n :\n :\n : ( )\n :\n :\n \n \n AI · AI \n \n \n \n \n \n( )\n( )\n(FAX)\n AI · AI \n .\n2026 \n ( ) :",
+      "analysis": {
+        "docType": "첨부서류",
+        "summary": "2026-19 \n AI · AI \n \n 2027 1 18 ( ), 14:00 ~ / 10 \n \n , \n※ 1 : + / 2 : ( )\n \n \n \n \n \n( )\n : ( ) (H.P)\n \n( )\n \n \n .\n2026. . .\n : \n :\n : [ ]\n \n \n \n \n \n : :\n \n ~ \n- \n·\n·\n·\n- \n·\n·\n- \n· \n· \n \n \n \n ( ) \n* : ( )\n※ \n \n1. \n2. \n \n ( ) \n \n \n \n \n \n \n( ) \n \n1. \n2. 3 \n3. \n4. \n5. \n6. \n \n1. \n2. \n3. \n4. \n5. \n6. \n7. \n .\n20 \n :\n :\n : ( )\n \n20 \n :\n :\n : ( )\n \n AI · AI \n \n ( ),...",
+        "checklist": [
+          "입찰 참가 자격 및 제한 조건 확인",
+          "제출 서류, 제출 방식, 마감 시간 확인",
+          "원문 PDF와 나라장터 공고 상세 정보 대조"
+        ],
+        "scoreTable": [
+          {
+            "item": "배점표/평가기준",
+            "detail": "문서 내 평가항목 또는 배점표 확인 필요"
+          }
+        ],
+        "analysisSource": "rule"
+      }
+    },
+    {
+      "id": "4",
+      "attachmentKey": "357f93be9d1f8571d32fa0ed",
+      "fileName": "붙임5 영남이공대학교 사업자등록증.pdf",
+      "extension": ".pdf",
+      "docType": "첨부서류",
+      "viewerType": "pdf",
+      "fileUrl": "/api/notices/R26BK01883087/000/files/4",
+      "originalFileUrl": "/api/notices/R26BK01883087/000/original-files/4",
+      "pdfUrl": "/api/notices/R26BK01883087/000/files/4",
+      "filePath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/붙임5 영남이공대학교 사업자등록증.pdf",
+      "viewerPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/붙임5 영남이공대학교 사업자등록증.pdf",
+      "pdfPath": "/home/runner/work/strategic-planning/strategic-planning/.cache/opportunity_analyzer/attachments/R26BK01883087-000/붙임5 영남이공대학교 사업자등록증.pdf",
+      "pageCount": 1,
+      "textLength": 0,
+      "extractionMethod": "converted-pdf-text",
+      "extractionError": "",
+      "viewerError": "",
+      "documentText": "",
+      "analysis": {
+        "docType": "첨부서류",
+        "summary": "첨부서류 파일입니다. 텍스트 추출 가능 여부를 확인한 뒤 세부 내용을 검토해야 합니다.",
+        "checklist": [
+          "입찰 참가 자격 및 제한 조건 확인",
+          "제출 서류, 제출 방식, 마감 시간 확인",
+          "원문 PDF와 나라장터 공고 상세 정보 대조"
+        ],
+        "scoreTable": [
+          {
+            "item": "배점표/평가기준",
+            "detail": "문서 내 평가항목 또는 배점표 확인 필요"
+          }
+        ],
+        "analysisSource": "rule"
+      }
+    }
+  ],
+  "documentText": "입 찰 공 고\n【입찰공고 번호: 구매 공고 제2026-19호】\n1. 입찰에 부치는 사항\n 가. 입찰건명: 대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업\n 나. 용역내용: 자세한 과업 범위 등은 [붙임] 제안 요청서 참조\n 다. 용역기간: 계약일로부터 30주(별도 협의)\n 라. 추정금액: 금726,000,000원(금칠억이천육백만원), 부가세 포함\n2. 입찰방법: 제한경쟁입찰, 협상에 의한 계약\n 가. 1단계: 제안서 평가 + 입찰가격 평가 / 2단계: 적격업체 중 고득점 순 협상 및 낙찰(계약)\n 나. 협상에 의한 계약으로 제안서 심사 및 가격심사 결과 최고점을 득한 사업자를 우선협상 \n대상자로 선정 후 원활한 협상이 이루어질 경우 낙찰자로 선정함\n \n3. 입찰 추진일정\n추 진 내 역 일 시 장소 또는 방법 등 비 고\n입찰공고 2026.12.7.(월) ~ 2027.1.18.(월) 우리 대학교 홈페이지 게시 G2B(나라장터)\n입찰참가신청서 접수\n(입찰등록 및 제안서 제출)\n2027.1.18.(월)\n12:00까지\n 본관 8층 사무국 총무팀\n - 제출시한 엄수\n - (사용)인감 지참\n제안서 발표평가 2027.1.18.(월) 14:00 ~ 본관10층 회의실(시한엄수) (발표평가 순서 별도 통보)\n가격 평가 및 협상 2027.1.18.(월) 16:00 G2B(나라장터) 전자입찰\n계약체결 2027.1.20.(수)예정 <낙찰업체 개별 연락> 본관 8층 사무국 총무팀 계약관련 추가 서류 제출\n당 계약사업 진행 계약체결 후 해당부서와 협의\n ※ 본 일정은 우리 대학 사정에 의하여 다소 변경될 수 있음.\n4. 주요공지사항\n 가. 본 입찰의 가격입찰은 전자입찰로만 가능하며, 공고 마감일시까지 가격입찰서를 제출한 입찰자만 \n제안서를 제출할 수 있음\n 나. 가격개찰 일시 및 장소\n 1) 일시: 제안서 평가 후 개찰\n 2) 장소: 국가종합전자조달시스템(나라장터)\n 다. 낙찰자가 면세요건에 해당하는 경우 낙찰금액에서 부가가치세 상당액을 차감한 금액으로 \n계약하므로, 면세업자인 경우에도 부가가치세 상당액을 포함하여 투찰하여야 함\n5. 입찰참가자격 \n 가. 「국가를 당사자로 하는 계약에 관한 법률」제27조 규정에 의거 부정당업자가 아닌 자로 \n같은 법 시행령 제12조 및 같은 법 시행규칙 제14조의 규정에 의한 입찰 참가자격 요건을 \n갖춘 자로 조달청 입찰참가자격 등록된 업체\n 나. 「중소기업기본법」제2조에 따른 중소기업자 또는「소상공인 보호 및 지원에 관한 법률」\n제2조에 따른 소상공인으로서「중소기업 범위 및 확인에 관한 규정」에 따라 발급된 중소\n기업 또는 소상공인확인서를 소지한 업체(단,「중소기업제품 구매촉진 및 판로지원에 관한 \n법률 시행령」제2조의3 제2호에 해당하는 비영리법인은 입찰참여 가능)\n ※ 상기 중소기업 또는 소상공인확인서는 입찰마감일까지 발급된 것으로 유효기간 내에 있어야 \n하며 중소기업공공구매 종합정보망(http://www.smpp.go.kr)에서 확인이 되지 않을 경우 입찰 \n참가자격이 없음\n 다. 대학의 입찰·계약규정 및 공고에서 정한 등록요건을 충족하고 입찰참가 제한 중에 있지 \n아니한 업체로서, 본 과업의 공급·설치·통합·지원을 이행할 수 있어야 함.\n 라. 고성능 AI 서버의 정품 공급과 제조사 또는 적법한 지원경로를 통한 3년 기술지원을 입증\n할 수 있어야 함.\n 마. 기타 제한 법령 및 영남이공대학교 내규에 저촉이 없는 업체\n 바. 공동도급 입찰 참여 및 하도급 불허\n6. 입찰 관련 구비서류: 아래의 순서로 당일 입찰 참가에 하자가 없도록 빠짐없이 준비 요망\n 가. 입찰참가등록 관련 제출서류(제안요청서 및 별지서식 참조)\n 1) 입찰참가신청서 1부.\n 2) 입찰보증금(입찰견적 금액의 5/100 이상에 해당하는 입찰이행보증보험증권) 1부.\n 3) 사업자등록증 1부.\n 4) (법인)등기부등본 1부.(해당업체에 한함)\n 5) 인감증명서 1부.\n 6) 사용인감계 1부.\n 7) 국세 및 지방세 완납증명서 각 1부.\n 8) 서약서 1부.\n 9) 정보비공개 동의서 1부.\n 10) 청렴계약이행서약서 1부.\n 11) 개인정보 수집·이용 동의서 1부.\n 12) 입찰참가자 자격 확인을 위한 4대 보험 중 어느 하나 가입 증명서 또는 법인의 경우 \n등기부등본에 등재된 임원 증명자료 \n 13) 입찰대리인 위임장 1부.(해당업체에 한함)\n 나. 제안서 및 기타 제출서류(제안요청서 및 별지서식 참조)\n 1) 제안서(업체 제안서 심사평가용 / A4 30페이지 내외) 9부, 파일수록 USB 1매.\n ※ [붙임] 제안요청서를 참고하여 작성할 것\n ※ 제안서 내용을 객관적으로 입증할 수 있는 관련 자료는 제안서의 별첨 자료로 제출\n 2) 제안업체 일반현황 및 연혁 1부.\n 3) 신용평가등급확인서 1부.\n 4) 업무수행 조직 및 인원현황 1부.\n 5) 참여인력 이력사항 1부.\n 6) 유사분야 사업실적 1부.\n 7) 입찰가격제안서 원본(봉인·날인, 세부 견적서 포함) 1부.\n ※ 필히 국가종합전자조달시스템(나라장터)에도 가격입찰서 제출\n 8) 제안발표자 인적사항 1부.\n 다. 계약시 구비서류 \n 1) 위탁운영 용역계약서(우리 대학교 소정양식) \n 2) 계약보증금(계약금액의 10/100 이상에 해당하는 계약이행보증보험증권) \n ※ 계약대상자가 계약상의 의무를 이행하지 아니할 때는 계약보증금을 대학에 귀속함.\n 3) 가격협상 합의서(대학 소정양식): 가격협상 시 작성\n 4) 낙찰(계약)금액과 일치하는 최종 세부 견적서 1부.\n7. 입찰보증금의 귀속: 낙찰자가 소정의 기일 내에 계약을 체결하지 아니할 때는 당해 입찰보증금을 \n대학에 귀속함.\n8. 입찰의 무효: 「국가를 당사자로 하는 계약에 관한 법률 시행규칙」제44조 준용\n9. 평가방법 및 협상대상자 선정방법\n 가. 입찰방법: 제한경쟁입찰,협상에 의한 계약\n 나. 평가방법: 제안서 평가점수(80점) + 입찰 가격점수(20점)을 합산하여 최고득점자를 1순위 \n우선협상대상자로 선정한다. 단, 제안서 평가점수가 배점한도(80점)의 85%(68점) \n미만인 자는 협상에서 제외한다.\n 다. 우선협상대상자와 예정가격 이하 협상을 통하여 계약을 체결하며, 협상이 이뤄지지 않을 \n경우 차순위자와 협상하여 계약을 체결한다.\n 라. 합산 점수가 동일한 업체가 2인 이상일 때에는 제안서 평가점수가 높은 업체를 선순위 \n우선협상대상자로 결정하되 제안서 평가점수도 동일한 경우에는 정성 평가점수가 높은 \n점수를 얻은 자를 우선순위로 한다. 정성 평가점수가 동일한 경우에는 세부평가 항목 \n중 배점이 큰 항목에서 높은 점수를 얻은자를 우선순위자로 함.\n 마. 입찰자별로 평가위원의 평가점수 중 최저와 최고점수를 제외(최저 또는 최고 점수가 2개 \n이상일 때는 이중 하나만 제외)한 후 나머지 평가점수를 산술평균하여 최종 평가점수를 \n부여함. 단, 평가점수가 소수점 이하가 있는 경우에는 소수점 셋째 자리에서 반올림 함.\n 바. 협상 적격자가 없는 경우에는 재공고를 함\n 사. 제안서 평가에 참가하지 않을 경우 협상 대상자에서 제외될 수 있음\n10. 제안서 평가항목 및 배점, 입찰가격 산식: [붙임] 제안요청서 참조\n11. 본 용역 제안요청서에 명기되지 않은 사항으로서 우리 대학교 총장이 필요하다고 인정하는 \n경우에는 「국가를 당사자로 하는 계약에 관한 법률」 관련 규정을 준용함.\n12. 입찰 관련 서류 배부처: 우리 대학교 사무국 총무팀(본관 8층)\n13. 기타사항\n 가. 본 용역의 입찰은 총액입찰로서 모두 부가가치세를 포함한 가격으로 산정하여야 함.\n 나. 입찰 참가자는 입찰 참가 전에 입찰에 관한 제반사항을 숙지하여야 하며, 이를 숙지하지 \n 못한 책임은 입찰참가자에게 있음. \n 다. 계약 체결 후 제안서에 대한 소유권․저작권 및 제2차적 저작권 등 일체의 권리는 영남이공\n대학교에 귀속됨\n 라. 심사 전․후 평가 위원과 입찰 참가 업체가 어떠한 형태로든 관련되어서는 안 되며 이를 어길 \n경우 실격 처리할 수 있음\n 마. 모든 제안업체는 담합 행위 또는 공정성과 투명성을 저해하거나 심사에 영향을 미칠 어떠한 \n행위도 금지하며 허위서류 제출 등 부정한 방법으로 응모한 경우 실격 처리됨\n 바. 제안서 내용 등과 관련하여 제3자의 저작권을 침해한 사항이 발생할 경우에는 제안사에게 \n일체의 책임이 있음\n 사. 제안서에 대한 해석상의 차이가 있을 경우 상호 협의하되, 조정이 불가능하다고 판단될 \n경우에는 영남이공대학교의 결정에 따라야 함\n 아. 제출된 제안서는 일체 반환되지 않으며 평가결과 세부내용도 공개하지 않음\n 자. 가격협상에 의해 최종 낙찰된 업체는 본교에 가격협상합의서(대학소정양식) 및 최종 \n세부견적서를 제출.\n 차. 보증보험증권 발행시 피보험자, 계약 및 납품 후 세금계산서 발행은 영남이공대학교 \n산학협력단(514-82-09525)으로 할 것.\n 카. 본 입찰 관련 기타 자세한 사항은 사무국 총무팀(053-650-9163)으로 문의하시고, 제안서 \n및 기타 위탁운영 용역 내용에 관한 문의는 AID사업단(053-650-9191)으로 문의하여 주시기 \n바랍니다.\n 타. 본 입찰공고는 입찰유의서로 갈음함. \n위와 같이 공고함.\n2026년 12월 7일\n영 남 이 공 대 학 교 총 장",
+  "summary": {
+    "title": "대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업",
+    "budget": "공고서 확인",
+    "deadline": "공고서 확인",
+    "method": "제한경쟁입찰, 협상에 의한 계약",
+    "requirements": [
+      {
+        "label": "입찰 자격",
+        "text": "공고서의 입찰참가자격 항목 확인 필요"
+      },
+      {
+        "label": "과업 범위",
+        "text": "가. 입찰건명: 대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업\n 나. 용역내용: 자세한 과업 범위 등은 [붙임] 제안 요청서 참조\n 다. 용역기간: 계약일로부터 30주(별도 협의)\n 라. 추정금액: 금726,000,000원(금칠억이천육백만원), 부가세 포함"
+      }
+    ],
+    "strength": "PDF 변환본에서 공고문 텍스트를 직접 추출했습니다. 자격, 일정, 예산 항목을 우선 검토할 수 있습니다.",
+    "risk": "원본 HWP와 PDF 변환본 내용이 다를 경우 원본이 우선될 수 있으므로 최종 제출 전 원본 공고서를 함께 확인해야 합니다.",
+    "opportunity": "공고서와 제안요청서의 평가항목을 기준으로 당사 강점과 수행 경험을 연결해 제안 전략을 정리할 필요가 있습니다.",
+    "timeline": [
+      {
+        "label": "입찰 서류 제출 마감",
+        "date": "공고서 확인"
+      },
+      {
+        "label": "공고 상세 일정",
+        "date": "공고서 원문 기준 확인"
+      }
+    ],
+    "analysisVersion": 30,
+    "insightSource": "rule"
+  },
+  "proposalSheets": {
+    "id": "R26BK01883087-000",
+    "sourceFile": "붙임1 입찰공고.pdf",
+    "generatedAt": "2026-12-07T15:54:07.960809",
+    "match": {
+      "noticeId": "R26BK01883087-000",
+      "bidNtceNo": "R26BK01883087",
+      "bidNtceOrd": "000",
+      "noticeNumber": "R26BK01883087-000",
+      "projectName": "대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업",
+      "keywords": [
+        "대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업",
+        "R26BK01883087-000"
+      ]
+    },
+    "noticeInfo": {
+      "details": [
+        {
+          "label": "공고종류",
+          "value": "용역 공고",
+          "note": ""
+        },
+        {
+          "label": "수요기관",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "사업(과제)명",
+          "value": "대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업",
+          "note": ""
+        },
+        {
+          "label": "담당자 연락처",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "입찰공고번호",
+          "value": "R26BK01883087-000",
+          "note": ""
+        },
+        {
+          "label": "공고명",
+          "value": "대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업",
+          "note": ""
+        },
+        {
+          "label": "입찰 참가 자격",
+          "value": "가. 「국가를 당사자로 하는 계약에 관한 법률」제27조 규정에 의거 부정당업자가 아닌 자로 \n같은 법 시행령 제12조 및 같은 법 시행규칙 제14조의 규정에 의한 입찰 참가자격 요건을 \n갖춘 자로 조달청 입찰참가자격 등록된 업체\n 나. 「중소기업기본법」제2조에 따른 중소기업자 또는「소상공인 보호 및 지원에 관한 법률」\n제2조에 따른 소상공인으로서「중소기업 범위 및 확인에 관한 규정」에 따라 발급된 중소\n기업 또는 소상공인확인서를 소지한 업체(단,「중소기업제품 구매촉진 및 판로지원에 관한 \n법률 시행령」제2조의3 제2호에 해당하는 비영리법인은 입찰참여 가능)\n ※ 상기 중소기업 또는 소상공인확인서는 입찰마감일까지 발급된 것으로 유효기간 내에 있어야 \n하며 중소기업공공구매 종합정보망(http://www.smpp.go.kr)에서 확인이 되지 않을 경우 입찰 \n참가자격이 없음\n 다. 대학의 입찰·계약규정 및 공고에서 정한 등록요건을 충족하고 입찰참가 제한 중에 있지 \n아니한 업체로서, 본 과업의 공급·설치·통합·지원을 이행할 수 있어야 함.\n 라. 고성능 AI 서버의 정품 공급과 제조사 또는 적법한 지원경로를 통한 3년 기술지원을 입증\n할 수 있어야 함.\n 마. 기타 제한 법령 및 영남이공대학교 내규에 저촉이 없는 업체\n 바. 공동도급 입찰 참여 및 하도급 불허\n6. 입찰 관련 구비서류: 아래의 순서로 당일 입찰 참가에 하자가 없도록 빠짐없이 준비 요망\n 가. 입찰참가등록 관련 제출서류(제안요청서 및 별지서식 참조)\n 1) 입찰참가신청서 1부.\n 2) 입찰보증금(입찰견적 금액의 5/100 이상에 해당하는 입찰이행보증보험증권) 1부.\n 3) 사업자등록증 1부.\n 4) (법인)등기부등본 1부.(해당업체에 한함)\n 5) 인감증명서 1부.\n 6) 사용인감계 1부.\n 7) 국세 및 지방세 완납증명서....",
+          "note": ""
+        },
+        {
+          "label": "공동수급협정서 제출 및 구성방식",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "입찰방식",
+          "value": "제한경쟁입찰, 협상에 의한 계약 가. 1단계: 제안서 평가 + 입찰가격 평가 / 2단계: 적격업체 중 고득점 순 협상 및 낙찰(계약)",
+          "note": ""
+        },
+        {
+          "label": "서류일자(=제출일자=입찰일자)",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "세부품명",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "낙찰방법세부기준",
+          "value": "평가방법 및 협상대상자 선정방법",
+          "note": ""
+        },
+        {
+          "label": "계약방법",
+          "value": "제한경쟁입찰, 협상에 의한 계약 가. 1단계: 제안서 평가 + 입찰가격 평가 / 2단계: 적격업체 중 고득점 순 협상 및 낙찰(계약)",
+          "note": ""
+        },
+        {
+          "label": "낙찰방법",
+          "value": "제한경쟁입찰, 협상에 의한 계약 가. 1단계: 제안서 평가 + 입찰가격 평가 / 2단계: 적격업체 중 고득점 순 협상 및 낙찰(계약)",
+          "note": ""
+        },
+        {
+          "label": "계약구분",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "사업금액",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "납품기한(사업수행기간)",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "제안 발표",
+          "value": "",
+          "note": ""
+        },
+        {
+          "label": "비고",
+          "value": "첨부파일 원문 텍스트 기반 자동 추출",
+          "note": ""
+        }
+      ],
+      "detailGroups": [
+        {
+          "category": "사업 개요",
+          "items": [
+            {
+              "label": "사업명",
+              "value": "대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업",
+              "note": ""
+            },
+            {
+              "label": "발주처",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "예산",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "사업 기간",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "과업 범위",
+              "value": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "category": "평가 방식",
+          "items": [
+            {
+              "label": "계약/낙찰 방식",
+              "value": "제한경쟁입찰, 협상에 의한 계약 가. 1단계: 제안서 평가 + 입찰가격 평가 / 2단계: 적격업체 중 고득점 순 협상 및 낙찰(계약)",
+              "note": ""
+            },
+            {
+              "label": "협상/적격심사 여부",
+              "value": "협상에 의한 계약",
+              "note": ""
+            },
+            {
+              "label": "기술:가격 배점비",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "평가 절차",
+              "value": "평가방법 및 협상대상자 선정방법\n 가. 입찰방법: 제한경쟁입찰,협상에 의한 계약\n 나. 평가방법: 제안서 평가점수(80점) + 입찰 가격점수(20점)을 합산하여 최고득점자를 1순위 \n우선협상대상자로 선정한다. 단, 제안서 평가점수가 배점한도(80점)의 85%(68점) \n미만인 자는 협상에서 제외한다.\n 다. 우선협상대상자와 예정가격 이하 협상을 통하여 계약을 체결하며, 협상이 이뤄지지 않을 \n경우 차순위자와 협상하여 계약을 체결한다.\n 라. 합산 점수가 동일한 업체가 2인 이상일 때에는 제안서 평가점수가 높은 업체를 선순위 \n우선협상대상자로 결정하되 제안서 평가점수도 동일한 경우에는 정성 평가점수가 높은 \n점수를 얻은 자를 우선순위로 한다. 정성 평가점수가 동일한 경우에는 세부평가 항목 \n중 배점이 큰 항목에서 높은 점수를 얻은자를 우선순위자로 함.\n 마. 입찰자별로 평가위원의 평가점수 중 최저와 최고점수를 제외(최저 또는 최고 점수가 2개 \n이상일 때는 이중 하나만 제외)한 후 나머지 평가점수를 산술평균하여 최종 평가점수를 \n부여함. 단, 평가점수가 소수점 이하가 있는 경우에는 소수점 셋째 자리에서 반올림 함.\n 바. 협상 적격자가 없는 경우에는 재공고를 함\n 사. 제안서 평가에 참가하지 않을 경우 협상 대상자에서 제외될 수 있음\n10. 제안서 평가항목 및 배점, 입찰가격 산식: [",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "category": "제출 형식 제한",
+          "items": [
+            {
+              "label": "제안서 매수 제한",
+              "value": "제안서(업체 제안서 심사평가용 / A430페이지 내외) 9부, 파일수록 USB 1매. ※ [붙임] 제안요청서를 참고하여 작성할 것 ※ 제안서 내용을 객관적으로 입증할 수 있는 관련 자료는 제안서의 별첨 자료로 제출 2) 제안업체 일반현황 및 연혁 1부.",
+              "note": ""
+            },
+            {
+              "label": "규격",
+              "value": "A430페이지 내외) 9부, 파일수록 USB 1매. ※ [붙임] 제안요청서를 참고하여 작성할 것 ※ 제안서 내용을 객관적으로 입증할 수 있는 관련 자료는 제안서의 별첨 자료로 제출 2) 제안업체 일반현황 및 연혁 1부. 3) 신용평가등급확인서 1부. 4) 업무수행 조직 및 인원현황 1부. 5) 참여인력 이력사항 1부. 6) 유사분야 사업실적 1부. 7) 입찰가격제안서 원본(봉인·",
+              "note": ""
+            },
+            {
+              "label": "원본/사본/PDF/HWPX 등 형식",
+              "value": "제안서 및 기타 제출서류(제안요청서 및 별지서식 참조) 1) 제안서(업체 제안서 심사평가용 / A430페이지 내외) 9부, 파일수록 USB 1매. ※ [붙임] 제안요청서를 참고하여 작성할 것 ※ 제안서 내용을 객관적으로 입증할 수 있는 관련 자료는 제안서의 별첨 자료로 제출 2) 제안업체 일반현황 및 연혁 1부. 3) 신용평가등급확인서 1부. 4) 업무수행 조직 및 인원현황 1부. 5) 참여인력 이력사항 1부. 6) 유사분야 사업실적 1부.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "category": "일정·방법",
+          "items": [
+            {
+              "label": "마감 일시",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "제출 방법·제출처",
+              "value": "나라장터) 입찰참가신청서 접수 (입찰등록 및 제안서 제출) 2027.1.18.(월) 12:00까지 본관 8층 사무국 총무팀 - 제출시한 엄수 - (사용)인감 지참 제안서 발표평가 2027.1.18.(월) 14:00 ~ 본관10층 회의실(시한엄수) (발표평가 순서 별도 통보) 가격 평가 및 협상 2027.1.18.(월) 16:00 G2B(나라장터) 전자입찰 계약체결 2027.1.20.(수)예정",
+              "note": ""
+            },
+            {
+              "label": "질의응답·설명회 일정",
+              "value": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "category": "공동수급 의무",
+          "items": [
+            {
+              "label": "컨소시엄 구성 의무·제한",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "주관사 지분 요건",
+              "value": "",
+              "note": ""
+            },
+            {
+              "label": "의무 하도급 비율",
+              "value": "",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "code": "ECR-001",
+          "requirement": "PSR",
+          "name": "PSR",
+          "detail": "-TER · 2 -SER · 2 -QUR · 2 -COR · 2 -PMR · · 3 –PSR · · 3",
+          "type": "필수",
+          "category": "장비구성 요구사항",
+          "source": ""
+        },
+        {
+          "code": "ECR-002",
+          "requirement": "PSR",
+          "name": "PSR",
+          "detail": "GPU GPU",
+          "type": "필수",
+          "category": "장비구성 요구사항",
+          "source": ""
+        },
+        {
+          "code": "ECR-003",
+          "requirement": "GPU",
+          "name": "GPU",
+          "detail": "GPU",
+          "type": "필수",
+          "category": "장비구성 요구사항",
+          "source": ""
+        },
+        {
+          "code": "ECR-004",
+          "requirement": "GPU",
+          "name": "GPU",
+          "detail": "CPU",
+          "type": "필수",
+          "category": "장비구성 요구사항",
+          "source": ""
+        },
+        {
+          "code": "ECR-005",
+          "requirement": "CPU",
+          "name": "CPU",
+          "detail": "-PMR · · 3 –PSR · · 3 2 ECR-002 GPU GPU 3 ECR-003 GPU",
+          "type": "필수",
+          "category": "장비구성 요구사항",
+          "source": ""
+        },
+        {
+          "code": "ECR-006",
+          "requirement": "CPU",
+          "name": "CPU",
+          "detail": "–PSR · · 3 2 ECR-002 GPU GPU 3 ECR-003 GPU",
+          "type": "필수",
+          "category": "장비구성 요구사항",
+          "source": ""
+        },
+        {
+          "code": "ECR-007",
+          "requirement": "CPU",
+          "name": "CPU",
+          "detail": "· ·",
+          "type": "필수",
+          "category": "장비구성 요구사항",
+          "source": ""
+        },
+        {
+          "code": "ECR-008",
+          "requirement": "CPU",
+          "name": "CPU",
+          "detail": "2 ECR-002 GPU GPU 3 ECR-003 GPU 7 ECR-007 · ·",
+          "type": "필수",
+          "category": "장비구성 요구사항",
+          "source": ""
+        },
+        {
+          "code": "ECR-009",
+          "requirement": "AI",
+          "name": "AI",
+          "detail": "AI",
+          "type": "필수",
+          "category": "장비구성 요구사항",
+          "source": ""
+        },
+        {
+          "code": "SFR-001",
+          "requirement": "AI",
+          "name": "AI",
+          "detail": "·",
+          "type": "필수",
+          "category": "기능 요구사항",
+          "source": ""
+        },
+        {
+          "code": "SFR-002",
+          "requirement": "AI",
+          "name": "AI",
+          "detail": "GPU",
+          "type": "필수",
+          "category": "기능 요구사항",
+          "source": ""
+        },
+        {
+          "code": "SFR-003",
+          "requirement": "GPU",
+          "name": "GPU",
+          "detail": "7 ECR-007 · · 9 ECR-009 AI SFR-001 AI ·",
+          "type": "필수",
+          "category": "기능 요구사항",
+          "source": ""
+        },
+        {
+          "code": "SFR-004",
+          "requirement": "GPU",
+          "name": "GPU",
+          "detail": "API",
+          "type": "필수",
+          "category": "기능 요구사항",
+          "source": ""
+        },
+        {
+          "code": "SFR-005",
+          "requirement": "API",
+          "name": "API",
+          "detail": "7 ECR-007 · · 9 ECR-009 AI SFR-001 AI · 11 SFR-002 GPU",
+          "type": "필수",
+          "category": "기능 요구사항",
+          "source": ""
+        },
+        {
+          "code": "PER-001",
+          "requirement": "API",
+          "name": "API",
+          "detail": "9 ECR-009 AI SFR-001 AI · 11 SFR-002 GPU",
+          "type": "필수",
+          "category": "성능 요구사항",
+          "source": ""
+        },
+        {
+          "code": "PER-002",
+          "requirement": "API",
+          "name": "API",
+          "detail": "·",
+          "type": "필수",
+          "category": "성능 요구사항",
+          "source": ""
+        },
+        {
+          "code": "PER-003",
+          "requirement": "API",
+          "name": "API",
+          "detail": "SIR-001",
+          "type": "필수",
+          "category": "성능 요구사항",
+          "source": ""
+        },
+        {
+          "code": "DAR-001",
+          "requirement": "SIR-002",
+          "name": "SIR-002",
+          "detail": "· ·",
+          "type": "필수",
+          "category": "데이터 요구사항",
+          "source": ""
+        },
+        {
+          "code": "DAR-002",
+          "requirement": "SIR-002",
+          "name": "SIR-002",
+          "detail": "16 PER-002 · SIR-001 DAR-001 · ·",
+          "type": "필수",
+          "category": "데이터 요구사항",
+          "source": ""
+        },
+        {
+          "code": "TER-001",
+          "requirement": "SIR-002",
+          "name": "SIR-002",
+          "detail": "·",
+          "type": "필수",
+          "category": "테스트 요구사항",
+          "source": ""
+        },
+        {
+          "code": "TER-002",
+          "requirement": "SIR-002",
+          "name": "SIR-002",
+          "detail": "SIR-001 DAR-001 · · TER-001 ·",
+          "type": "필수",
+          "category": "테스트 요구사항",
+          "source": ""
+        },
+        {
+          "code": "SER-001",
+          "requirement": "SIR-002",
+          "name": "SIR-002",
+          "detail": "· ·",
+          "type": "필수",
+          "category": "보안 요구사항",
+          "source": ""
+        },
+        {
+          "code": "SER-002",
+          "requirement": "SER-002",
+          "name": "SER-002",
+          "detail": "DAR-001 · · TER-001 · SER-001 · ·",
+          "type": "필수",
+          "category": "보안 요구사항",
+          "source": ""
+        },
+        {
+          "code": "QUR-001",
+          "requirement": "QUR-001",
+          "name": "QUR-001",
+          "detail": "·",
+          "type": "필수",
+          "category": "품질 요구사항",
+          "source": ""
+        },
+        {
+          "code": "QUR-002",
+          "requirement": "QUR-002",
+          "name": "QUR-002",
+          "detail": "TER-001 · SER-001 · · QUR-001 ·",
+          "type": "필수",
+          "category": "품질 요구사항",
+          "source": ""
+        },
+        {
+          "code": "COR-001",
+          "requirement": "COR-001",
+          "name": "COR-001",
+          "detail": "SER-001 · · QUR-001 ·",
+          "type": "필수",
+          "category": "제약사항",
+          "source": ""
+        },
+        {
+          "code": "COR-002",
+          "requirement": "COR-002",
+          "name": "COR-002",
+          "detail": "SER-001 · · QUR-001 ·",
+          "type": "필수",
+          "category": "제약사항",
+          "source": ""
+        },
+        {
+          "code": "PMR-001",
+          "requirement": "PMR-001",
+          "name": "PMR-001",
+          "detail": "QUR-001 ·",
+          "type": "필수",
+          "category": "프로젝트관리 요구사항",
+          "source": ""
+        },
+        {
+          "code": "PMR-002",
+          "requirement": "PMR-002",
+          "name": "PMR-002",
+          "detail": "·",
+          "type": "필수",
+          "category": "프로젝트관리 요구사항",
+          "source": ""
+        },
+        {
+          "code": "PMR-003",
+          "requirement": "PMR-003",
+          "name": "PMR-003",
+          "detail": "QUR-001 · 31 PMR-002 ·",
+          "type": "필수",
+          "category": "프로젝트관리 요구사항",
+          "source": ""
+        },
+        {
+          "code": "PSR-001",
+          "requirement": "PSR-001",
+          "name": "PSR-001",
+          "detail": "·",
+          "type": "필수",
+          "category": "프로젝트지원 요구사항",
+          "source": ""
+        },
+        {
+          "code": "PSR-002",
+          "requirement": "PSR-002",
+          "name": "PSR-002",
+          "detail": "PSR-002",
+          "type": "필수",
+          "category": "프로젝트지원 요구사항",
+          "source": ""
+        },
+        {
+          "code": "PSR-003",
+          "requirement": "PSR-003",
+          "name": "PSR-003",
+          "detail": "31 PMR-002 · 33 PSR-001 · 34 PSR-002 3",
+          "type": "필수",
+          "category": "프로젝트지원 요구사항",
+          "source": ""
+        }
+      ],
+      "risks": [
+        {
+          "title": "실적·인증 요건",
+          "detail": "중소기업기본법」제2조에 따른 중소기업자 또는「소상공인 보호 및 지원에 관한 법률」",
+          "severity": "확인"
+        },
+        {
+          "title": "공동수급·하도급",
+          "detail": "하도급 불허",
+          "severity": "확인"
+        },
+        {
+          "title": "감점·실격 조건",
+          "detail": "무효: 「국가를 당사자로 하는 계약에 관한 법률 시행규칙」제44조 준용",
+          "severity": "확인"
+        }
+      ],
+      "clarifications": [
+        {
+          "question": "기술평가와 가격평가의 정확한 배점비를 확인해야 합니다.",
+          "reason": "공고문상 자동 추출 결과 배점비가 명확하지 않습니다."
+        }
+      ],
+      "summary": {
+        "projectName": "대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업",
+        "agency": "",
+        "noticeNumber": "R26BK01883087-000",
+        "budget": "",
+        "period": "",
+        "deadline": "",
+        "method": "제한경쟁입찰, 협상에 의한 계약 가. 1단계: 제안서 평가 + 입찰가격 평가 / 2단계: 적격업체 중 고득점 순 협상 및 낙찰(계약)",
+        "contractMethod": "제한경쟁입찰, 협상에 의한 계약 가. 1단계: 제안서 평가 + 입찰가격 평가 / 2단계: 적격업체 중 고득점 순 협상 및 낙찰(계약)"
+      }
+    },
+    "checklist": {
+      "title": "제출 서류 목록",
+      "subtitle": "사업(과제)명: 대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업",
+      "method": "제출방법: 제한경쟁입찰, 협상에 의한 계약 가. 1단계: 제안서 평가 + 입찰가격 평가 / 2단계: 적격업체 중 고득점 순 협상 및 낙찰(계약)",
+      "headers": [
+        "No",
+        "제출서류",
+        "서식",
+        "담당자",
+        "주관기관(대표사)",
+        "마감일",
+        "비고"
+      ],
+      "organizationHeaders": [
+        "주관기관(대표사)"
+      ],
+      "items": [
+        {
+          "no": 1,
+          "document": "입찰참가신청서",
+          "form": "별지 1",
+          "owner": "",
+          "organizations": [
+            {
+              "name": "주관기관(대표사)",
+              "required": true,
+              "checked": false
+            }
+          ],
+          "deadline": "",
+          "note": "",
+          "extra": ""
+        }
+      ],
+      "notes": [
+        "첨부파일 원문 텍스트 기반 자동 추출 결과입니다. 최종 제출 전 원문 검증이 필요합니다."
+      ]
+    },
+    "scoring": {
+      "title": "배점표 분석",
+      "totalSummary": "평가항목 3개 추출",
+      "items": [
+        {
+          "major": "평가항목",
+          "middle": "",
+          "minor": "제안서 평가점수",
+          "score": 80.0,
+          "weight": 80.0,
+          "grade": "A",
+          "strategy": "Win Theme 핵심 적용. 독자적 방법론과 정량 목표를 전면 배치",
+          "detail": "제안서 평가점수 80점"
+        },
+        {
+          "major": "평가항목",
+          "middle": "",
+          "minor": "입찰 가격점수",
+          "score": 20.0,
+          "weight": 20.0,
+          "grade": "A",
+          "strategy": "Win Theme 핵심 적용. 독자적 방법론과 정량 목표를 전면 배치",
+          "detail": "입찰 가격점수 20점"
+        },
+        {
+          "major": "평가항목",
+          "middle": "",
+          "minor": "제안서 평가점수가 배점한도",
+          "score": 80.0,
+          "weight": 80.0,
+          "grade": "A",
+          "strategy": "Win Theme 핵심 적용. 독자적 방법론과 정량 목표를 전면 배치",
+          "detail": "제안서 평가점수가 배점한도 80점"
+        }
+      ],
+      "totals": {
+        "score": 180.0,
+        "weight": 180.0,
+        "gradeA": 3,
+        "gradeB": 0,
+        "gradeC": 0
+      }
+    },
+    "analysisVersion": 30
+  },
+  "proposalMapping": {
+    "id": "R26BK01883087-000",
+    "generatedAt": "2026-12-07T15:54:20.582251",
+    "sourceAnalysisAt": "2026-12-07T15:54:07.960809",
+    "projectName": "대규모 생성형 AI 모델 개발·운영을 위한 고성능 AI 연산 서버 도입 및 구축 사업",
+    "sourceFile": "붙임2 제안요청서(고성능 AI서버).hwp",
+    "requirementSourceFiles": [
+      "붙임2 제안요청서(고성능 AI서버).hwp"
+    ],
+    "extractionWarnings": [],
+    "documentTypes": [
+      {
+        "type": "quantitative",
+        "label": "정량제안서",
+        "detected": false
+      },
+      {
+        "type": "qualitative",
+        "label": "정성제안서",
+        "detected": false
+      }
+    ],
+    "requirementTraceability": [
+      {
+        "code": "ECR-001",
+        "name": "ECR-001",
+        "detail": "○ GPU 8 1 . · · (BOM)· · . ○ . . ○ · .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "quantitative",
+        "targetSection": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "ECR-002",
+        "name": "GPU GPU",
+        "detail": "B200 8GPU ○ NVIDIA Blackwell B200 GPU 8 · . ○ GPU 180GB , 1,440GB HBM3e . 64TB/s .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "quantitative",
+        "targetSection": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "ECR-003",
+        "name": "GPU",
+        "detail": "8GPU · ○ NVLink/NVSwitch . NVSwitch 2 , GPU 14.4TB/s . ○ · , ·GPU · . ○ 8GPU collective , PCIe",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "quantitative",
+        "targetSection": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "ECR-004",
+        "name": "CPU",
+        "detail": "GPU ○ CPU 2 , 112 . Xeon Platinum 8570 2 CPU . ○ 2TB , ECC 4TB . ○ , · , .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "quantitative",
+        "targetSection": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "ECR-005",
+        "name": "ECR-005",
+        "detail": "○ OS NVMe SSD 1.9TB 2 , NVMe SSD 3.84TB 8 . ○ 30.72TB . ○ OS , SSD · .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "quantitative",
+        "targetSection": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "ECR-006",
+        "name": "ECR-006",
+        "detail": "○ ConnectX-7 400Gb/s 8 , BlueField-3 DPU 2 ( ) · . ○ 10Gb/s RJ45 NIC, 100Gb/s Ethernet NIC RJ45 BMC . ○ , ·",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "quantitative",
+        "targetSection": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "ECR-007",
+        "name": "· ·",
+        "detail": "○ . 10U, 444×482.2×897.1mm, 142.4kg . ○ 14.3kW · , , , · . ○ , · · · ·PDU·",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "quantitative",
+        "targetSection": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "ECR-008",
+        "name": "ECR-008",
+        "detail": "·AI ○ NVIDIA DGX OS/Ubuntu OS, GPU , CUDA, · . ○ NVIDIA AI Enterprise Mission Control/Run:ai . ○ AI , · , · , ·",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "quantitative",
+        "targetSection": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "ECR-009",
+        "name": "AI",
+        "detail": "AI · · ○ 19 1 · . 42U , · . ○ · · , , . ·",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "quantitative",
+        "targetSection": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "SFR-001",
+        "name": "AI",
+        "detail": "· · ○ PyTorch , Python, JupyterLab SSH . ○ · · . ○ , , .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅲ. 기능·데이터·인터페이스 구현 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "SFR-002",
+        "name": "GPU",
+        "detail": "○ · · . ○ GPU , · , · . · . ○ . GPU ·SW .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅲ. 기능·데이터·인터페이스 구현 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "SFR-003",
+        "name": "SFR-003",
+        "detail": "○ 1 GPU GPU . ○ · · LoRA/QLoRA · · . ○ , , , , GPU .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅲ. 기능·데이터·인터페이스 구현 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "SFR-004",
+        "name": "API",
+        "detail": "○ vLLM 1 API . ○ · · , , . ○ · . · · .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅲ. 기능·데이터·인터페이스 구현 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "SFR-005",
+        "name": "15",
+        "detail": "· · · , CPU· · · . ○ GPU/ · · . ○ · · . . (PER)",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅲ. 기능·데이터·인터페이스 구현 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "PER-001",
+        "name": "PER-001",
+        "detail": "· · . ○ · · · · · ·GPU · · · . ○ . .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅳ. 성능·품질·보안·제약 대응 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "PER-002",
+        "name": "·",
+        "detail": "· ○ GPU · (tokens/s), (TTFT), . ○ GPU . ○ · PFLOPS",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅳ. 성능·품질·보안·제약 대응 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "PER-003",
+        "name": "18",
+        "detail": "○ , GPU· , . · · · . ○ · . . (SIR)",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅳ. 성능·품질·보안·제약 대응 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "SIR-001",
+        "name": "SIR-001",
+        "detail": "○ · IP· · · . ○ . 400Gb/s . ○ · · ·",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅲ. 기능·데이터·인터페이스 구현 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "SIR-002",
+        "name": "20",
+        "detail": "○ · · . ○ · · . . (DAR)",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅲ. 기능·데이터·인터페이스 구현 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "DAR-001",
+        "name": "· ·",
+        "detail": "○ · · · · · . ○ · · . ○ · · .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅲ. 기능·데이터·인터페이스 구현 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "DAR-002",
+        "name": "22",
+        "detail": "· , , · · · . ○ , · . ○ 1 .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅲ. 기능·데이터·인터페이스 구현 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "TER-001",
+        "name": "·",
+        "detail": "○ 35 · · · · · · . ○ . ○ , .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅳ. 성능·품질·보안·제약 대응 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "TER-002",
+        "name": "24",
+        "detail": "· · , 8GPU · · , · · , · · · . ○ . . ○ · . . (SER)",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅳ. 성능·품질·보안·제약 대응 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "SER-001",
+        "name": "· ·",
+        "detail": "AI ○ , , , , . ○ BMC· . ○ · , API",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅳ. 성능·품질·보안·제약 대응 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "SER-002",
+        "name": "26",
+        "detail": "· , · . ○ · · · 3 . ○ · . . . (QUR)",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅳ. 성능·품질·보안·제약 대응 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "QUR-001",
+        "name": "·",
+        "detail": "○ , · , . ○ · ·OS·AI . ○ · .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅳ. 성능·품질·보안·제약 대응 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "QUR-002",
+        "name": "28",
+        "detail": "○ · · · . ○ . . (COR)",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅳ. 성능·품질·보안·제약 대응 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "COR-001",
+        "name": "COR-001",
+        "detail": "· · · . ○ · , · · . ○ . . ○ · ·",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅳ. 성능·품질·보안·제약 대응 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "COR-002",
+        "name": "30",
+        "detail": "○ SW· · . ○ · . ○ · · · · · . 3",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅳ. 성능·품질·보안·제약 대응 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "PMR-001",
+        "name": "PMR-001",
+        "detail": "· ·AI SW· · . ○ · · · . ○ .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅴ. 프로젝트 관리 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "PMR-002",
+        "name": "·",
+        "detail": "○ 10 · · · · · · · . ○ GPU . · · . ○ , .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅴ. 프로젝트 관리 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "PMR-003",
+        "name": "PMR-003",
+        "detail": "· · · · · . ○ , · · · . ○ . . (PSR)",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅴ. 프로젝트 관리 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "PSR-001",
+        "name": "·",
+        "detail": "○ 8 , 8 . ○ · , · , , , · · . ○ , , , API, · . ○ , , · · .",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅵ. 프로젝트 지원 및 전환 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "PSR-002",
+        "name": "3",
+        "detail": "· ○ 3 · SW · . . ○ · · · ·",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅵ. 프로젝트 지원 및 전환 방안",
+        "status": "mapped",
+        "note": ""
+      },
+      {
+        "code": "PSR-003",
+        "name": "4.",
+        "detail": "○ , · , . ○ · · · . Ⅳ 1.",
+        "source": "붙임2 제안요청서(고성능 AI서버).hwp",
+        "proposalType": "qualitative",
+        "targetSection": "정성제안서 Ⅵ. 프로젝트 지원 및 전환 방안",
+        "status": "mapped",
+        "note": ""
+      }
+    ],
+    "scoringPagePlan": [
+      {
+        "scoreItem": "제안서 평가점수",
+        "score": 80.0,
+        "targetSection": "정성제안서 Ⅲ. 요구사항별 이행 방안",
+        "proposalType": "qualitative",
+        "recommendedPages": 22,
+        "mappedRequirementCodes": [],
+        "source": "배점표",
+        "detail": "제안서 평가점수 80점"
+      },
+      {
+        "scoreItem": "입찰 가격점수",
+        "score": 20.0,
+        "targetSection": "정성제안서 Ⅲ. 요구사항별 이행 방안",
+        "proposalType": "qualitative",
+        "recommendedPages": 6,
+        "mappedRequirementCodes": [],
+        "source": "배점표",
+        "detail": "입찰 가격점수 20점"
+      },
+      {
+        "scoreItem": "제안서 평가점수가 배점한도",
+        "score": 80.0,
+        "targetSection": "정성제안서 Ⅲ. 요구사항별 이행 방안",
+        "proposalType": "qualitative",
+        "recommendedPages": 22,
+        "mappedRequirementCodes": [],
+        "source": "배점표",
+        "detail": "제안서 평가점수가 배점한도 80점"
+      }
+    ],
+    "scoringSource": "proposalSheets.scoring",
+    "tableOfContents": [
+      {
+        "proposalType": "quantitative",
+        "title": "정량제안서",
+        "children": [
+          {
+            "title": "Ⅱ. 입찰 참가자격 및 증빙",
+            "section": "정량제안서 Ⅱ. 입찰 참가자격 및 증빙",
+            "requirementCodes": [
+              "ECR-001",
+              "ECR-002",
+              "ECR-003",
+              "ECR-004",
+              "ECR-005",
+              "ECR-006",
+              "ECR-007",
+              "ECR-008",
+              "ECR-009"
+            ],
+            "recommendedPages": 0
+          }
+        ]
+      },
+      {
+        "proposalType": "qualitative",
+        "title": "정성제안서",
+        "children": [
+          {
+            "title": "Ⅲ. 기능·데이터·인터페이스 구현 방안",
+            "section": "정성제안서 Ⅲ. 기능·데이터·인터페이스 구현 방안",
+            "requirementCodes": [
+              "SFR-001",
+              "SFR-002",
+              "SFR-003",
+              "SFR-004",
+              "SFR-005",
+              "SIR-001",
+              "SIR-002",
+              "DAR-001",
+              "DAR-002"
+            ],
+            "recommendedPages": 0
+          },
+          {
+            "title": "Ⅳ. 성능·품질·보안·제약 대응 방안",
+            "section": "정성제안서 Ⅳ. 성능·품질·보안·제약 대응 방안",
+            "requirementCodes": [
+              "PER-001",
+              "PER-002",
+              "PER-003",
+              "TER-001",
+              "TER-002",
+              "SER-001",
+              "SER-002",
+              "QUR-001",
+              "QUR-002",
+              "COR-001",
+              "COR-002"
+            ],
+            "recommendedPages": 0
+          },
+          {
+            "title": "Ⅴ. 프로젝트 관리 방안",
+            "section": "정성제안서 Ⅴ. 프로젝트 관리 방안",
+            "requirementCodes": [
+              "PMR-001",
+              "PMR-002",
+              "PMR-003"
+            ],
+            "recommendedPages": 0
+          },
+          {
+            "title": "Ⅵ. 프로젝트 지원 및 전환 방안",
+            "section": "정성제안서 Ⅵ. 프로젝트 지원 및 전환 방안",
+            "requirementCodes": [
+              "PSR-001",
+              "PSR-002",
+              "PSR-003"
+            ],
+            "recommendedPages": 0
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "totalRequirements": 35,
+      "mappedRequirements": 35,
+      "unmappedRequirements": [],
+      "ambiguousRequirements": [],
+      "isComplete": true,
+      "message": "모든 요구사항이 원문 코드 기준으로 목차에 1:1 매핑되었습니다."
+    }
+  }
+}
